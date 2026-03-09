@@ -8,6 +8,106 @@
 POE 查價工具 (Built with Electron and Vue2)
 > 絕大部分的物品皆可搜尋 - 支援台服、國際服（繁體中文）
 
+---
+
+## 開發者安裝與啟動說明
+
+### 環境需求
+
+| 工具 | 建議版本 |
+| --- | --- |
+| [Node.js](https://nodejs.org/) | v14.x – v16.x |
+| npm | v6+（隨 Node.js 附帶） |
+
+> **注意**：此專案使用 `electron@14`，建議搭配 Node.js v14 或 v16，避免原生模組編譯問題。
+
+---
+
+### 1. 取得原始碼
+
+```bash
+git clone https://github.com/rChinnnn/rchin-poe-trade.git
+cd rchin-poe-trade
+```
+
+---
+
+### 2. 安裝相依套件
+
+```bash
+npm install
+```
+
+> `postinstall` 腳本會自動執行 `electron-builder install-app-deps`，為 Electron 安裝對應的原生模組。
+
+---
+
+### 3. 開發模式啟動（Electron）
+
+```bash
+npm run start
+# 或
+npm run electron:serve
+```
+
+啟動後會同時開啟 Vue 開發伺服器與 Electron 視窗，支援 Hot Reload。
+
+---
+
+### 4. 僅啟動 Web 開發伺服器（無 Electron）
+
+```bash
+npm run serve
+```
+
+在瀏覽器開啟 `http://localhost:8080` 預覽。
+
+---
+
+### 5. 打包成執行檔（Binary）
+
+```bash
+npm run build
+# 或
+npm run electron:build
+```
+
+打包完成後，輸出檔案位於 `dist_electron/` 目錄：
+
+| 檔案 | 說明 |
+| --- | --- |
+| `rchin-poe-trade-Setup-x.x.x.exe` | 安裝版（NSIS），支援自動更新 |
+| `rchin-poe-trade-x.x.x.exe` | 可攜版（Portable），免安裝 |
+
+---
+
+### 6. 程式碼檢查（Lint）
+
+```bash
+npm run lint
+```
+
+---
+
+### 常見問題
+
+**Q：`npm install` 時出現原生模組編譯錯誤？**
+- 確認 Node.js 版本為 v14 或 v16。
+- Windows 需安裝 [windows-build-tools](https://github.com/felixrieseberg/windows-build-tools)：
+  ```bash
+  npm install --global --production windows-build-tools
+  ```
+
+**Q：Electron 視窗無法開啟？**
+- 確認 `npm install` 已成功完成且無錯誤。
+- 嘗試刪除 `node_modules` 後重新安裝：
+  ```bash
+  Remove-Item -Recurse -Force node_modules
+  npm install
+  ```
+
+---
+
 ### 贊助連結 
 * 此工具為開源程式，歡迎分享給親朋好友使用，也歡迎贊助一杯咖啡
   * [歐付寶（O'Pay）](https://p.opay.tw/lE5Yu)

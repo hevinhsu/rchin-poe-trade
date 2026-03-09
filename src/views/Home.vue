@@ -733,7 +733,7 @@ export default {
       searchJson_Def: {
         "query": {
           "status": {
-            "option": "online"
+            "option": "securable"
           },
           "stats": [{
             "type": "and",
