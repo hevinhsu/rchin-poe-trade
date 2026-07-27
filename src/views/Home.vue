@@ -438,9 +438,16 @@ const {
   shell
 } = require('electron')
 
+function removeRollRanges (text) {
+  return text.replace(
+    /\([+-]?\d+(?:\.\d+)?-[+-]?\d+(?:\.\d+)?\)/g,
+    ''
+  )
+}
+
 function extractStatValues (itemText, statTemplate) {
   const numberPattern = '([+-]?\\d+(?:\\.\\d+)?)'
-  const normalizedItemText = itemText
+  const normalizedItemText = removeRollRanges(itemText)
     .replace(/\((?:implicit|fractured|scourge|crafted|enchant)\)/g, '')
     .replace('減少', '增加')
     .trim()
@@ -1778,7 +1785,7 @@ export default {
 
       for (let index = itemStatStart; index < itemStatEnd; index++) {
         if (itemArray[index] !== "--------" && itemArray[index]) {
-          let text = itemArray[index]
+          let text = removeRollRanges(itemArray[index])
           itemDisplayStats.push(itemArray[index])
           if (itemArray[index].indexOf('(implicit)') > -1) { // 固定屬性
             text = text.substring(0, text.indexOf('(implicit)')) // 刪除(implicit)字串
