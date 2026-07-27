@@ -2111,7 +2111,7 @@ export default {
           "option": optionValue,
           "min": randomMinValue,
           "max": randomMaxValue,
-          "isValue": statValues.length > 0 || randomMinValue !== '' || randomMaxValue !== '',
+          "isValue": apiStatText.includes('#') || statValues.length > 0 || randomMinValue !== '' || randomMaxValue !== '',
           "isNegative": isNegativeStat,
           "isSearch": isStatSearch,
           "type": element.type
