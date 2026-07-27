@@ -1,7 +1,7 @@
 {
-    "thanks": "非常感謝 poedb 提供翻譯表",
+    "thanks": "非常感謝 poedb 提供翻譯表；3.29 搜尋項目由官方交易 API 同步",
     "code": 200,
-    "size": 5363,
+    "size": 5351,
     "data": [
         {
             "type": "Class",
@@ -1941,22 +1941,22 @@
         {
             "type": "BaseType",
             "us": "Driftwood Wand",
-            "lang": "朽木法杖"
+            "lang": "裂肉者"
         },
         {
             "type": "BaseType",
             "us": "Goat's Horn",
-            "lang": "羊角法杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Carved Wand",
             "lang": "粗紋法杖"
         },
         {
             "type": "BaseType",
+            "us": "Carved Wand",
+            "lang": "軀體魔杖"
+        },
+        {
+            "type": "BaseType",
             "us": "Quartz Wand",
-            "lang": "石英法杖"
+            "lang": "朽木之棒"
         },
         {
             "type": "BaseType",
@@ -1971,7 +1971,7 @@
         {
             "type": "BaseType",
             "us": "Pagan Wand",
-            "lang": "異教法杖"
+            "lang": "恐懼之爪"
         },
         {
             "type": "BaseType",
@@ -1981,7 +1981,7 @@
         {
             "type": "BaseType",
             "us": "Engraved Wand",
-            "lang": "符文法杖"
+            "lang": "呼喚法杖"
         },
         {
             "type": "BaseType",
@@ -1991,27 +1991,27 @@
         {
             "type": "BaseType",
             "us": "Coiled Wand",
-            "lang": "纏繞法杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Omen Wand",
             "lang": "靈兆法杖"
         },
         {
             "type": "BaseType",
+            "us": "Omen Wand",
+            "lang": "水晶權杖"
+        },
+        {
+            "type": "BaseType",
             "us": "Heathen Wand",
-            "lang": "異徒法杖"
+            "lang": "褻瀆法杖"
         },
         {
             "type": "BaseType",
             "us": "Demon's Horn",
-            "lang": "魔角法杖"
+            "lang": "靈兆法杖"
         },
         {
             "type": "BaseType",
             "us": "Imbued Wand",
-            "lang": "魔性法杖"
+            "lang": "動能魔杖"
         },
         {
             "type": "BaseType",
@@ -2031,37 +2031,37 @@
         {
             "type": "BaseType",
             "us": "Profane Wand",
-            "lang": "褻瀆法杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Assembler Wand",
-            "lang": "拼裝法杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Congregator Wand",
-            "lang": "匯能法杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Accumulator Wand",
-            "lang": "蓄能法杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Calling Wand",
             "lang": "呼喚法杖"
         },
         {
             "type": "BaseType",
+            "us": "Assembler Wand",
+            "lang": "匯能法杖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Congregator Wand",
+            "lang": "蓄能法杖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Accumulator Wand",
+            "lang": "軀體魔杖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Calling Wand",
+            "lang": "卡魯權杖"
+        },
+        {
+            "type": "BaseType",
             "us": "Convening Wand",
-            "lang": "召集法杖"
+            "lang": "魚竿"
         },
         {
             "type": "BaseType",
             "us": "Convoking Wand",
-            "lang": "召喚法杖"
+            "lang": "拼裝法杖"
         },
         {
             "type": "BaseType",
@@ -2071,7 +2071,7 @@
         {
             "type": "BaseType",
             "us": "Skinning Knife",
-            "lang": "剝皮刀"
+            "lang": "鏽斧"
         },
         {
             "type": "BaseType",
@@ -2081,7 +2081,7 @@
         {
             "type": "BaseType",
             "us": "Stiletto",
-            "lang": "銳利刺匕"
+            "lang": "影語權杖"
         },
         {
             "type": "BaseType",
@@ -2136,12 +2136,12 @@
         {
             "type": "BaseType",
             "us": "Royal Skean",
-            "lang": "皇家雙刃匕"
+            "lang": "靈玉巨斧"
         },
         {
             "type": "BaseType",
             "us": "Fiend Dagger",
-            "lang": "妖魔短匕"
+            "lang": "柴斧"
         },
         {
             "type": "BaseType",
@@ -2161,12 +2161,12 @@
         {
             "type": "BaseType",
             "us": "Ambusher",
-            "lang": "伏擊刺刃"
+            "lang": "靈玉巨斧"
         },
         {
             "type": "BaseType",
             "us": "Ezomyte Dagger",
-            "lang": "艾茲麥短匕"
+            "lang": "朽木之幹"
         },
         {
             "type": "BaseType",
@@ -2221,7 +2221,7 @@
         {
             "type": "BaseType",
             "us": "Nailed Fist",
-            "lang": "拳釘"
+            "lang": "鬥士長劍"
         },
         {
             "type": "BaseType",
@@ -2246,7 +2246,7 @@
         {
             "type": "BaseType",
             "us": "Timeworn Claw",
-            "lang": "遠古戰爪"
+            "lang": "瓦爾戰爪"
         },
         {
             "type": "BaseType",
@@ -2256,7 +2256,7 @@
         {
             "type": "BaseType",
             "us": "Fright Claw",
-            "lang": "恐懼之爪"
+            "lang": "魔性法杖"
         },
         {
             "type": "BaseType",
@@ -2281,7 +2281,7 @@
         {
             "type": "BaseType",
             "us": "Gut Ripper",
-            "lang": "裂臟鉤"
+            "lang": "螺紋法杖"
         },
         {
             "type": "BaseType",
@@ -2311,7 +2311,7 @@
         {
             "type": "BaseType",
             "us": "Throat Stabber",
-            "lang": "刺喉刃"
+            "lang": "征戰之劍"
         },
         {
             "type": "BaseType",
@@ -2326,7 +2326,7 @@
         {
             "type": "BaseType",
             "us": "Vaal Claw",
-            "lang": "瓦爾戰爪"
+            "lang": "裂臟鉤"
         },
         {
             "type": "BaseType",
@@ -2336,7 +2336,7 @@
         {
             "type": "BaseType",
             "us": "Terror Claw",
-            "lang": "恐懼之牙"
+            "lang": "軍團長劍"
         },
         {
             "type": "BaseType",
@@ -2361,12 +2361,12 @@
         {
             "type": "BaseType",
             "us": "Rusted Hatchet",
-            "lang": "鏽斧"
+            "lang": "反曲弓"
         },
         {
             "type": "BaseType",
             "us": "Jade Hatchet",
-            "lang": "碎玉斧"
+            "lang": "恐懼之牙"
         },
         {
             "type": "BaseType",
@@ -2391,12 +2391,12 @@
         {
             "type": "BaseType",
             "us": "Decorative Axe",
-            "lang": "富貴之斧"
+            "lang": "魚竿"
         },
         {
             "type": "BaseType",
             "us": "Spectral Axe",
-            "lang": "幽魂之斧"
+            "lang": "審判長杖"
         },
         {
             "type": "BaseType",
@@ -2411,7 +2411,7 @@
         {
             "type": "BaseType",
             "us": "Tomahawk",
-            "lang": "征戰之斧"
+            "lang": "碎玉斧"
         },
         {
             "type": "BaseType",
@@ -2451,7 +2451,7 @@
         {
             "type": "BaseType",
             "us": "Siege Axe",
-            "lang": "破城斧"
+            "lang": "魚竿"
         },
         {
             "type": "BaseType",
@@ -2461,7 +2461,7 @@
         {
             "type": "BaseType",
             "us": "Butcher Axe",
-            "lang": "屠戮之斧"
+            "lang": "裂臟鉤"
         },
         {
             "type": "BaseType",
@@ -2471,12 +2471,7 @@
         {
             "type": "BaseType",
             "us": "Royal Axe",
-            "lang": "皇家之斧"
-        },
-        {
-            "type": "BaseType",
-            "us": "Infernal Axe",
-            "lang": "武器外觀：煉獄魔斧"
+            "lang": "夜語長劍"
         },
         {
             "type": "BaseType",
@@ -2506,7 +2501,7 @@
         {
             "type": "BaseType",
             "us": "Charan's Sword",
-            "lang": "查蘭之劍"
+            "lang": "魔性法杖"
         },
         {
             "type": "BaseType",
@@ -2516,7 +2511,7 @@
         {
             "type": "BaseType",
             "us": "Rusted Sword",
-            "lang": "鏽劍"
+            "lang": "瓦爾軍刃"
         },
         {
             "type": "BaseType",
@@ -2526,7 +2521,7 @@
         {
             "type": "BaseType",
             "us": "Sabre",
-            "lang": "舊軍刀"
+            "lang": "粗紋法杖"
         },
         {
             "type": "BaseType",
@@ -2536,7 +2531,7 @@
         {
             "type": "BaseType",
             "us": "War Sword",
-            "lang": "征戰之劍"
+            "lang": "長弓"
         },
         {
             "type": "BaseType",
@@ -2546,7 +2541,7 @@
         {
             "type": "BaseType",
             "us": "Elegant Sword",
-            "lang": "貴族之劍"
+            "lang": "鯨骨細刃"
         },
         {
             "type": "BaseType",
@@ -2561,7 +2556,7 @@
         {
             "type": "BaseType",
             "us": "Variscite Blade",
-            "lang": "碧銅短劍"
+            "lang": "寶石之劍"
         },
         {
             "type": "BaseType",
@@ -2581,17 +2576,17 @@
         {
             "type": "BaseType",
             "us": "Elder Sword",
-            "lang": "智者長劍"
+            "lang": "獵魂之弓"
         },
         {
             "type": "BaseType",
             "us": "Graceful Sword",
-            "lang": "權貴之劍"
+            "lang": "異教法杖"
         },
         {
             "type": "BaseType",
             "us": "Twilight Blade",
-            "lang": "暮光長劍"
+            "lang": "審判長杖"
         },
         {
             "type": "BaseType",
@@ -2601,7 +2596,7 @@
         {
             "type": "BaseType",
             "us": "Gemstone Sword",
-            "lang": "寶石之劍"
+            "lang": "粗紋法杖"
         },
         {
             "type": "BaseType",
@@ -2611,12 +2606,12 @@
         {
             "type": "BaseType",
             "us": "Gladius",
-            "lang": "鬥士長劍"
+            "lang": "舊軍刀"
         },
         {
             "type": "BaseType",
             "us": "Legion Sword",
-            "lang": "軍團長劍"
+            "lang": "水晶權杖"
         },
         {
             "type": "BaseType",
@@ -2626,12 +2621,12 @@
         {
             "type": "BaseType",
             "us": "Eternal Sword",
-            "lang": "永恆之劍"
+            "lang": "貴族之劍"
         },
         {
             "type": "BaseType",
             "us": "Midnight Blade",
-            "lang": "夜語長劍"
+            "lang": "高山重刃"
         },
         {
             "type": "BaseType",
@@ -2661,7 +2656,7 @@
         {
             "type": "BaseType",
             "us": "Whalebone Rapier",
-            "lang": "鯨骨細刃"
+            "lang": "帝國重錘"
         },
         {
             "type": "BaseType",
@@ -2696,12 +2691,12 @@
         {
             "type": "BaseType",
             "us": "Smallsword",
-            "lang": "小劍"
+            "lang": "花魁之劍"
         },
         {
             "type": "BaseType",
             "us": "Wyrmbone Rapier",
-            "lang": "龍骨細劍"
+            "lang": "小劍"
         },
         {
             "type": "BaseType",
@@ -2736,7 +2731,7 @@
         {
             "type": "BaseType",
             "us": "Courtesan Sword",
-            "lang": "花魁之劍"
+            "lang": "騎兵軍刀"
         },
         {
             "type": "BaseType",
@@ -2761,7 +2756,7 @@
         {
             "type": "BaseType",
             "us": "Vaal Rapier",
-            "lang": "瓦爾細劍"
+            "lang": "獄炎重劍"
         },
         {
             "type": "BaseType",
@@ -2776,12 +2771,12 @@
         {
             "type": "BaseType",
             "us": "Dragoon Sword",
-            "lang": "騎兵軍刀"
+            "lang": "朽木法杖"
         },
         {
             "type": "BaseType",
             "us": "Driftwood Club",
-            "lang": "朽木之棒"
+            "lang": "瓦爾巨斧"
         },
         {
             "type": "BaseType",
@@ -2816,7 +2811,7 @@
         {
             "type": "BaseType",
             "us": "Dream Mace",
-            "lang": "夢境之錘"
+            "lang": "艾茲麥巨劍"
         },
         {
             "type": "BaseType",
@@ -2851,12 +2846,12 @@
         {
             "type": "BaseType",
             "us": "Ornate Mace",
-            "lang": "華麗之錘"
+            "lang": "朽木之幹"
         },
         {
             "type": "BaseType",
             "us": "Phantom Mace",
-            "lang": "幻象之錘"
+            "lang": "拳釘"
         },
         {
             "type": "BaseType",
@@ -2896,7 +2891,7 @@
         {
             "type": "BaseType",
             "us": "Nightmare Mace",
-            "lang": "夢魘之錘"
+            "lang": "虛影權杖"
         },
         {
             "type": "BaseType",
@@ -2941,7 +2936,7 @@
         {
             "type": "BaseType",
             "us": "Iron Sceptre",
-            "lang": "冷鐵權杖"
+            "lang": "艾茲麥長杖"
         },
         {
             "type": "BaseType",
@@ -2956,7 +2951,7 @@
         {
             "type": "BaseType",
             "us": "Shadow Sceptre",
-            "lang": "影語權杖"
+            "lang": "殘暴巨劍"
         },
         {
             "type": "BaseType",
@@ -2966,7 +2961,7 @@
         {
             "type": "BaseType",
             "us": "Grinning Fetish",
-            "lang": "遠古之祭"
+            "lang": "風暴長杖"
         },
         {
             "type": "BaseType",
@@ -2976,7 +2971,7 @@
         {
             "type": "BaseType",
             "us": "Crystal Sceptre",
-            "lang": "水晶權杖"
+            "lang": "皇家長杖"
         },
         {
             "type": "BaseType",
@@ -2991,7 +2986,7 @@
         {
             "type": "BaseType",
             "us": "Royal Sceptre",
-            "lang": "皇家權杖"
+            "lang": "馬拉克斯弓"
         },
         {
             "type": "BaseType",
@@ -3006,12 +3001,12 @@
         {
             "type": "BaseType",
             "us": "Karui Sceptre",
-            "lang": "卡魯權杖"
+            "lang": "拳釘"
         },
         {
             "type": "BaseType",
             "us": "Tyrant's Sekhem",
-            "lang": "暴君之統"
+            "lang": "花冠重錘"
         },
         {
             "type": "BaseType",
@@ -3021,7 +3016,7 @@
         {
             "type": "BaseType",
             "us": "Platinum Sceptre",
-            "lang": "白金權杖"
+            "lang": "粗製弓"
         },
         {
             "type": "BaseType",
@@ -3036,7 +3031,7 @@
         {
             "type": "BaseType",
             "us": "Void Sceptre",
-            "lang": "虛影權杖"
+            "lang": "符文法杖"
         },
         {
             "type": "BaseType",
@@ -3066,22 +3061,22 @@
         {
             "type": "BaseType",
             "us": "Short Bow",
-            "lang": "短弓"
+            "lang": "瓦爾細劍"
         },
         {
             "type": "BaseType",
             "us": "Long Bow",
-            "lang": "長弓"
+            "lang": "軍團長劍"
         },
         {
             "type": "BaseType",
             "us": "Composite Bow",
-            "lang": "合成弓"
+            "lang": "反曲弓"
         },
         {
             "type": "BaseType",
             "us": "Recurve Bow",
-            "lang": "反曲弓"
+            "lang": "恐懼之牙"
         },
         {
             "type": "BaseType",
@@ -3096,57 +3091,57 @@
         {
             "type": "BaseType",
             "us": "Death Bow",
-            "lang": "死亡之弓"
+            "lang": "智者長劍"
         },
         {
             "type": "BaseType",
             "us": "Reflex Bow",
-            "lang": "反射弓"
-        },
-        {
-            "type": "BaseType",
-            "us": "Grove Bow",
-            "lang": "叢林獵弓"
-        },
-        {
-            "type": "BaseType",
-            "us": "Decurve Bow",
-            "lang": "直弓"
-        },
-        {
-            "type": "BaseType",
-            "us": "Compound Bow",
-            "lang": "複合弓"
-        },
-        {
-            "type": "BaseType",
-            "us": "Sniper Bow",
-            "lang": "狙殺弓"
-        },
-        {
-            "type": "BaseType",
-            "us": "Ivory Bow",
-            "lang": "象牙弓"
-        },
-        {
-            "type": "BaseType",
-            "us": "Highborn Bow",
-            "lang": "貴族之弓"
-        },
-        {
-            "type": "BaseType",
-            "us": "Decimation Bow",
-            "lang": "獵魂之弓"
-        },
-        {
-            "type": "BaseType",
-            "us": "Steelwood Bow",
             "lang": "鋼木之弓"
         },
         {
             "type": "BaseType",
+            "us": "Grove Bow",
+            "lang": "海德隆之弓"
+        },
+        {
+            "type": "BaseType",
+            "us": "Decurve Bow",
+            "lang": "複合弓"
+        },
+        {
+            "type": "BaseType",
+            "us": "Compound Bow",
+            "lang": "狙殺弓"
+        },
+        {
+            "type": "BaseType",
+            "us": "Sniper Bow",
+            "lang": "象牙弓"
+        },
+        {
+            "type": "BaseType",
+            "us": "Ivory Bow",
+            "lang": "貴族之弓"
+        },
+        {
+            "type": "BaseType",
+            "us": "Highborn Bow",
+            "lang": "獵魂之弓"
+        },
+        {
+            "type": "BaseType",
+            "us": "Decimation Bow",
+            "lang": "皇家雙刃匕"
+        },
+        {
+            "type": "BaseType",
+            "us": "Steelwood Bow",
+            "lang": "妖魔短匕"
+        },
+        {
+            "type": "BaseType",
             "us": "Thicket Bow",
-            "lang": "林野獵弓"
+            "lang": "城塞戰弓"
         },
         {
             "type": "BaseType",
@@ -3156,7 +3151,7 @@
         {
             "type": "BaseType",
             "us": "Ranger Bow",
-            "lang": "漫遊之弓"
+            "lang": "深淵巨斧"
         },
         {
             "type": "BaseType",
@@ -3176,27 +3171,27 @@
         {
             "type": "BaseType",
             "us": "Harbinger Bow",
-            "lang": "先驅者之弓"
+            "lang": "精緻之刃"
         },
         {
             "type": "BaseType",
             "us": "Maraketh Bow",
-            "lang": "馬拉克斯弓"
+            "lang": "帝國長杖"
         },
         {
             "type": "BaseType",
             "us": "Hedron Bow",
-            "lang": "海德隆之弓"
-        },
-        {
-            "type": "BaseType",
-            "us": "Foundry Bow",
             "lang": "鑄造之弓"
         },
         {
             "type": "BaseType",
-            "us": "Solarine Bow",
+            "us": "Foundry Bow",
             "lang": "日耀之弓"
+        },
+        {
+            "type": "BaseType",
+            "us": "Solarine Bow",
+            "lang": "反射弓"
         },
         {
             "type": "BaseType",
@@ -3206,12 +3201,12 @@
         {
             "type": "BaseType",
             "us": "Primitive Staff",
-            "lang": "粗製長杖"
+            "lang": "長杖"
         },
         {
             "type": "BaseType",
             "us": "Long Staff",
-            "lang": "長杖"
+            "lang": "武術長杖"
         },
         {
             "type": "BaseType",
@@ -3231,22 +3226,22 @@
         {
             "type": "BaseType",
             "us": "Vile Staff",
-            "lang": "毒牙長杖"
+            "lang": "刺喉刃"
         },
         {
             "type": "BaseType",
             "us": "Crescent Staff",
-            "lang": "新月長杖"
+            "lang": "月神長杖"
         },
         {
             "type": "BaseType",
             "us": "Woodful Staff",
-            "lang": "堅木長杖"
+            "lang": "細柄長杖"
         },
         {
             "type": "BaseType",
             "us": "Quarterstaff",
-            "lang": "細柄長杖"
+            "lang": "虎牙巨劍"
         },
         {
             "type": "BaseType",
@@ -3256,7 +3251,7 @@
         {
             "type": "BaseType",
             "us": "Serpentine Staff",
-            "lang": "蛇紋長杖"
+            "lang": "艾茲麥巨斧"
         },
         {
             "type": "BaseType",
@@ -3266,92 +3261,92 @@
         {
             "type": "BaseType",
             "us": "Foul Staff",
-            "lang": "惡靈長杖"
+            "lang": "毒牙長杖"
         },
         {
             "type": "BaseType",
             "us": "Moon Staff",
-            "lang": "月神長杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Primordial Staff",
-            "lang": "史典長杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Lathi",
-            "lang": "武術長杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Ezomyte Staff",
-            "lang": "艾茲麥長杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Maelström Staff",
-            "lang": "風暴長杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Imperial Staff",
-            "lang": "帝國長杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Judgement Staff",
-            "lang": "審判長杖"
-        },
-        {
-            "type": "BaseType",
-            "us": "Eclipse Staff",
             "lang": "月蝕長杖"
         },
         {
             "type": "BaseType",
-            "us": "Transformer Staff",
-            "lang": "變形長杖"
+            "us": "Primordial Staff",
+            "lang": "鋼木之弓"
         },
         {
             "type": "BaseType",
-            "us": "Reciprocation Staff",
-            "lang": "鐘擺長杖"
+            "us": "Lathi",
+            "lang": "碎玉斧"
         },
         {
             "type": "BaseType",
-            "us": "Battery Staff",
-            "lang": "蓄能長杖"
+            "us": "Ezomyte Staff",
+            "lang": "馬拉克斯弓"
         },
         {
             "type": "BaseType",
-            "us": "Capacity Rod",
+            "us": "Maelström Staff",
+            "lang": "伏擊刺刃"
+        },
+        {
+            "type": "BaseType",
+            "us": "Imperial Staff",
+            "lang": "惡靈長杖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Judgement Staff",
+            "lang": "獅爪巨劍"
+        },
+        {
+            "type": "BaseType",
+            "us": "Eclipse Staff",
             "lang": "才能長桿"
         },
         {
             "type": "BaseType",
-            "us": "Potentiality Rod",
+            "us": "Transformer Staff",
+            "lang": "鐘擺長杖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Reciprocation Staff",
+            "lang": "蓄能長杖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Battery Staff",
+            "lang": "新月長杖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Capacity Rod",
             "lang": "潛能長桿"
         },
         {
             "type": "BaseType",
-            "us": "Eventuality Rod",
+            "us": "Potentiality Rod",
             "lang": "萬能長桿"
         },
         {
             "type": "BaseType",
-            "us": "Stone Axe",
+            "us": "Eventuality Rod",
             "lang": "石斧"
         },
         {
             "type": "BaseType",
+            "us": "Stone Axe",
+            "lang": "行刑巨斧"
+        },
+        {
+            "type": "BaseType",
             "us": "Jade Chopper",
-            "lang": "碎玉大斧"
+            "lang": "柴斧"
         },
         {
             "type": "BaseType",
             "us": "Woodsplitter",
-            "lang": "柴斧"
+            "lang": "史典長杖"
         },
         {
             "type": "BaseType",
@@ -3361,37 +3356,37 @@
         {
             "type": "BaseType",
             "us": "Double Axe",
-            "lang": "雙刃巨斧"
-        },
-        {
-            "type": "BaseType",
-            "us": "Gilded Axe",
             "lang": "金柄之斧"
         },
         {
             "type": "BaseType",
-            "us": "Shadow Axe",
+            "us": "Gilded Axe",
             "lang": "幽影巨斧"
         },
         {
             "type": "BaseType",
+            "us": "Shadow Axe",
+            "lang": "鐵鍛長杖"
+        },
+        {
+            "type": "BaseType",
             "us": "Dagger Axe",
-            "lang": "匕斧"
+            "lang": "猛禽爪斧"
         },
         {
             "type": "BaseType",
             "us": "Jasper Chopper",
-            "lang": "靈玉巨斧"
+            "lang": "碎玉斧"
         },
         {
             "type": "BaseType",
             "us": "Timber Axe",
-            "lang": "裂木巨斧"
+            "lang": "原始砍斧"
         },
         {
             "type": "BaseType",
             "us": "Headsman Axe",
-            "lang": "行刑巨斧"
+            "lang": "皇家權杖"
         },
         {
             "type": "BaseType",
@@ -3401,17 +3396,17 @@
         {
             "type": "BaseType",
             "us": "Noble Axe",
-            "lang": "權貴巨斧"
-        },
-        {
-            "type": "BaseType",
-            "us": "Abyssal Axe",
             "lang": "深淵巨斧"
         },
         {
             "type": "BaseType",
+            "us": "Abyssal Axe",
+            "lang": "朽木法杖"
+        },
+        {
+            "type": "BaseType",
             "us": "Talon Axe",
-            "lang": "猛禽爪斧"
+            "lang": "裂肉者"
         },
         {
             "type": "BaseType",
@@ -3446,42 +3441,42 @@
         {
             "type": "BaseType",
             "us": "Fleshripper",
-            "lang": "裂肉者"
+            "lang": "冷鐵權杖"
         },
         {
             "type": "BaseType",
             "us": "Prime Cleaver",
-            "lang": "原始砍斧"
-        },
-        {
-            "type": "BaseType",
-            "us": "Honed Cleaver",
             "lang": "珩磨砍斧"
         },
         {
             "type": "BaseType",
-            "us": "Apex Cleaver",
+            "us": "Honed Cleaver",
             "lang": "巔峰砍斧"
         },
         {
             "type": "BaseType",
+            "us": "Apex Cleaver",
+            "lang": "匕斧"
+        },
+        {
+            "type": "BaseType",
             "us": "Corroded Blade",
-            "lang": "鏽斑巨劍"
+            "lang": "帝國長杖"
         },
         {
             "type": "BaseType",
             "us": "Longsword",
-            "lang": "大劍"
-        },
-        {
-            "type": "BaseType",
-            "us": "Bastard Sword",
             "lang": "重劍"
         },
         {
             "type": "BaseType",
+            "us": "Bastard Sword",
+            "lang": "狂風法杖"
+        },
+        {
+            "type": "BaseType",
             "us": "Two-Handed Sword",
-            "lang": "雙手劍"
+            "lang": "術雕巨劍"
         },
         {
             "type": "BaseType",
@@ -3496,52 +3491,52 @@
         {
             "type": "BaseType",
             "us": "Spectral Sword",
-            "lang": "幽魂巨劍"
-        },
-        {
-            "type": "BaseType",
-            "us": "Curved Blade",
-            "lang": "彎刃"
-        },
-        {
-            "type": "BaseType",
-            "us": "Butcher Sword",
             "lang": "殺戮巨劍"
         },
         {
             "type": "BaseType",
-            "us": "Footman Sword",
-            "lang": "士兵巨劍"
-        },
-        {
-            "type": "BaseType",
-            "us": "Highland Blade",
-            "lang": "高山重刃"
-        },
-        {
-            "type": "BaseType",
-            "us": "Engraved Greatsword",
-            "lang": "符文巨劍"
-        },
-        {
-            "type": "BaseType",
-            "us": "Tiger Sword",
-            "lang": "虎牙巨劍"
-        },
-        {
-            "type": "BaseType",
-            "us": "Wraith Sword",
-            "lang": "凶靈巨劍"
-        },
-        {
-            "type": "BaseType",
-            "us": "Lithe Blade",
+            "us": "Curved Blade",
             "lang": "細刃"
         },
         {
             "type": "BaseType",
-            "us": "Headman's Sword",
+            "us": "Butcher Sword",
+            "lang": "士兵巨劍"
+        },
+        {
+            "type": "BaseType",
+            "us": "Footman Sword",
+            "lang": "鞭策之刃"
+        },
+        {
+            "type": "BaseType",
+            "us": "Highland Blade",
+            "lang": "螺紋法杖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Engraved Greatsword",
+            "lang": "短弓"
+        },
+        {
+            "type": "BaseType",
+            "us": "Tiger Sword",
+            "lang": "掃蕩者"
+        },
+        {
+            "type": "BaseType",
+            "us": "Wraith Sword",
             "lang": "行刑巨劍"
+        },
+        {
+            "type": "BaseType",
+            "us": "Lithe Blade",
+            "lang": "精緻之刃"
+        },
+        {
+            "type": "BaseType",
+            "us": "Headman's Sword",
+            "lang": "殘暴巨劍"
         },
         {
             "type": "BaseType",
@@ -3551,17 +3546,17 @@
         {
             "type": "BaseType",
             "us": "Ezomyte Blade",
-            "lang": "艾茲麥巨劍"
+            "lang": "鬥士長劍"
         },
         {
             "type": "BaseType",
             "us": "Vaal Greatsword",
-            "lang": "瓦爾巨劍"
+            "lang": "獅爪巨劍"
         },
         {
             "type": "BaseType",
             "us": "Lion Sword",
-            "lang": "獅爪巨劍"
+            "lang": "永恆之劍"
         },
         {
             "type": "BaseType",
@@ -3571,37 +3566,37 @@
         {
             "type": "BaseType",
             "us": "Exquisite Blade",
-            "lang": "精緻之刃"
+            "lang": "蛇紋長杖"
         },
         {
             "type": "BaseType",
             "us": "Rebuking Blade",
-            "lang": "鞭策之刃"
-        },
-        {
-            "type": "BaseType",
-            "us": "Blasting Blade",
             "lang": "爆破之刃"
         },
         {
             "type": "BaseType",
-            "us": "Banishing Blade",
+            "us": "Blasting Blade",
             "lang": "放逐之刃"
         },
         {
             "type": "BaseType",
+            "us": "Banishing Blade",
+            "lang": "彎刃"
+        },
+        {
+            "type": "BaseType",
             "us": "Driftwood Maul",
-            "lang": "朽木巨錘"
+            "lang": "沉鋼重錘"
         },
         {
             "type": "BaseType",
             "us": "Tribal Maul",
-            "lang": "祭儀巨錘"
+            "lang": "千斤錘"
         },
         {
             "type": "BaseType",
             "us": "Mallet",
-            "lang": "千斤錘"
+            "lang": "冷鐵重錘"
         },
         {
             "type": "BaseType",
@@ -3611,7 +3606,7 @@
         {
             "type": "BaseType",
             "us": "Jagged Maul",
-            "lang": "狼牙重錘"
+            "lang": "暮光長劍"
         },
         {
             "type": "BaseType",
@@ -3621,17 +3616,17 @@
         {
             "type": "BaseType",
             "us": "Fright Maul",
-            "lang": "恐懼重錘"
+            "lang": "圖騰巨錘"
         },
         {
             "type": "BaseType",
             "us": "Morning Star",
-            "lang": "晨星"
+            "lang": "日光錘"
         },
         {
             "type": "BaseType",
             "us": "Totemic Maul",
-            "lang": "圖騰巨錘"
+            "lang": "剛猛巨錘"
         },
         {
             "type": "BaseType",
@@ -3646,12 +3641,12 @@
         {
             "type": "BaseType",
             "us": "Spiny Maul",
-            "lang": "凶刺巨錘"
+            "lang": "華麗重錘"
         },
         {
             "type": "BaseType",
             "us": "Plated Maul",
-            "lang": "華麗重錘"
+            "lang": "威權巨錘"
         },
         {
             "type": "BaseType",
@@ -3661,7 +3656,7 @@
         {
             "type": "BaseType",
             "us": "Solar Maul",
-            "lang": "日光錘"
+            "lang": "花冠重錘"
         },
         {
             "type": "BaseType",
@@ -3671,12 +3666,12 @@
         {
             "type": "BaseType",
             "us": "Colossus Mallet",
-            "lang": "巨型重錘"
+            "lang": "掃蕩者"
         },
         {
             "type": "BaseType",
             "us": "Piledriver",
-            "lang": "掃蕩者"
+            "lang": "風暴長杖"
         },
         {
             "type": "BaseType",
@@ -3686,37 +3681,37 @@
         {
             "type": "BaseType",
             "us": "Imperial Maul",
-            "lang": "帝國重錘"
+            "lang": "鏽斑巨劍"
         },
         {
             "type": "BaseType",
             "us": "Terror Maul",
-            "lang": "懼靈重錘"
+            "lang": "死亡之弓"
         },
         {
             "type": "BaseType",
             "us": "Coronal Maul",
-            "lang": "花冠重錘"
+            "lang": "軍團長劍"
         },
         {
             "type": "BaseType",
             "us": "Blunt Force Condenser",
-            "lang": "鈍擊力凝聚錘"
-        },
-        {
-            "type": "BaseType",
-            "us": "Crushing Force Magnifier",
             "lang": "粉碎力增幅錘"
         },
         {
             "type": "BaseType",
-            "us": "Impact Force Propagator",
+            "us": "Crushing Force Magnifier",
             "lang": "衝擊力擴散錘"
         },
         {
             "type": "BaseType",
+            "us": "Impact Force Propagator",
+            "lang": "晨星"
+        },
+        {
+            "type": "BaseType",
             "us": "Fishing Rod",
-            "lang": "魚竿"
+            "lang": "先驅者之弓"
         },
         {
             "type": "BaseType",
@@ -4946,11 +4941,6 @@
         {
             "type": "BaseType",
             "us": "Conquest Helmet",
-            "lang": "頭部外觀：驍勇征戰者"
-        },
-        {
-            "type": "BaseType",
-            "us": "Conquest Helmet",
             "lang": "征戰頭盔"
         },
         {
@@ -4987,11 +4977,6 @@
             "type": "BaseType",
             "us": "Great Helmet",
             "lang": "巨盔"
-        },
-        {
-            "type": "BaseType",
-            "us": "Crusader Helmet",
-            "lang": "頭部外觀：聖戰軍王"
         },
         {
             "type": "BaseType",
@@ -5956,11 +5941,6 @@
         {
             "type": "BaseType",
             "us": "Scholar Boots",
-            "lang": "腳部外觀：真理智者"
-        },
-        {
-            "type": "BaseType",
-            "us": "Scholar Boots",
             "lang": "學者長靴"
         },
         {
@@ -5992,11 +5972,6 @@
             "type": "BaseType",
             "us": "Sage Slippers",
             "lang": "哲人便鞋"
-        },
-        {
-            "type": "BaseType",
-            "us": "Warlock Boots",
-            "lang": "腳部外觀：咒言術士"
         },
         {
             "type": "BaseType",
@@ -6101,17 +6076,7 @@
         {
             "type": "BaseType",
             "us": "Legion Boots",
-            "lang": "腳部外觀：鬼蛛軍閥"
-        },
-        {
-            "type": "BaseType",
-            "us": "Legion Boots",
             "lang": "軍團長靴"
-        },
-        {
-            "type": "BaseType",
-            "us": "Crusader Boots",
-            "lang": "腳部外觀：聖戰軍王"
         },
         {
             "type": "BaseType",
@@ -6351,11 +6316,6 @@
         {
             "type": "BaseType",
             "us": "Apprentice Gloves",
-            "lang": "手部外觀：幻影傭兵"
-        },
-        {
-            "type": "BaseType",
-            "us": "Apprentice Gloves",
             "lang": "學徒手套"
         },
         {
@@ -6412,11 +6372,6 @@
             "type": "BaseType",
             "us": "Sage Gloves",
             "lang": "哲人手套"
-        },
-        {
-            "type": "BaseType",
-            "us": "Warlock Gloves",
-            "lang": "手部外觀：咒言術士"
         },
         {
             "type": "BaseType",
@@ -6521,17 +6476,7 @@
         {
             "type": "BaseType",
             "us": "Legion Gloves",
-            "lang": "手部外觀：鬼蛛軍閥"
-        },
-        {
-            "type": "BaseType",
-            "us": "Legion Gloves",
             "lang": "軍團手套"
-        },
-        {
-            "type": "BaseType",
-            "us": "Crusader Gloves",
-            "lang": "手部外觀：聖戰軍王"
         },
         {
             "type": "BaseType",
@@ -6645,28 +6590,13 @@
         },
         {
             "type": "BaseType",
-            "us": "Small Life Flask",
-            "lang": "生命藥劑（小）"
-        },
-        {
-            "type": "BaseType",
             "us": "Medium Life Flask",
             "lang": "中型生命藥劑"
         },
         {
             "type": "BaseType",
-            "us": "Medium Life Flask",
-            "lang": "生命藥劑（中）"
-        },
-        {
-            "type": "BaseType",
             "us": "Large Life Flask",
             "lang": "大型生命藥劑"
-        },
-        {
-            "type": "BaseType",
-            "us": "Large Life Flask",
-            "lang": "生命藥劑（大）"
         },
         {
             "type": "BaseType",
@@ -6986,7 +6916,7 @@
         {
             "type": "BaseType",
             "us": "Spectral Shield Throw",
-            "lang": "盾靈投擲"
+            "lang": "破體之擊"
         },
         {
             "type": "BaseType",
@@ -6996,22 +6926,22 @@
         {
             "type": "BaseType",
             "us": "Ice Nova",
-            "lang": "冰霜新星"
+            "lang": "寒冰衝擊"
         },
         {
             "type": "BaseType",
             "us": "Leap Slam",
-            "lang": "躍擊"
+            "lang": "鋼之突刺"
         },
         {
             "type": "BaseType",
             "us": "Charged Dash",
-            "lang": "雷霆衝鋒"
+            "lang": "刀鋒亂舞"
         },
         {
             "type": "BaseType",
             "us": "Blade Flurry",
-            "lang": "刀鋒亂舞"
+            "lang": "奪魂勾索"
         },
         {
             "type": "BaseType",
@@ -7026,12 +6956,12 @@
         {
             "type": "BaseType",
             "us": "Ground Slam",
-            "lang": "裂地之擊"
+            "lang": "冰霜之錘"
         },
         {
             "type": "BaseType",
             "us": "Cleave",
-            "lang": "劈砍"
+            "lang": "雷霆衝鋒"
         },
         {
             "type": "BaseType",
@@ -7046,17 +6976,17 @@
         {
             "type": "BaseType",
             "us": "Double Strike",
-            "lang": "雙重打擊"
+            "lang": "霸氣之擊"
         },
         {
             "type": "BaseType",
             "us": "Lacerate",
-            "lang": "破空斬"
+            "lang": "力量驟雨"
         },
         {
             "type": "BaseType",
             "us": "Elemental Hit",
-            "lang": "元素打擊"
+            "lang": "碎地重擊"
         },
         {
             "type": "BaseType",
@@ -7066,7 +6996,7 @@
         {
             "type": "BaseType",
             "us": "Dual Strike",
-            "lang": "雙持打擊"
+            "lang": "雙重打擊"
         },
         {
             "type": "BaseType",
@@ -7076,22 +7006,22 @@
         {
             "type": "BaseType",
             "us": "Frenzy",
-            "lang": "狂怒"
+            "lang": "冰雹地雷"
         },
         {
             "type": "BaseType",
             "us": "Cold Snap",
-            "lang": "霜暴"
+            "lang": "劈砍"
         },
         {
             "type": "BaseType",
             "us": "Raise Zombie",
-            "lang": "殭屍復甦"
+            "lang": "喚醒幽魂"
         },
         {
             "type": "BaseType",
             "us": "Detonate Dead",
-            "lang": "屍體爆破"
+            "lang": "災厄"
         },
         {
             "type": "BaseType",
@@ -7106,27 +7036,27 @@
         {
             "type": "BaseType",
             "us": "Caustic Arrow",
-            "lang": "腐蝕箭矢"
+            "lang": "地裂陷阱"
         },
         {
             "type": "BaseType",
             "us": "Creeping Frost",
-            "lang": "寒霜滲透"
+            "lang": "電弧"
         },
         {
             "type": "BaseType",
             "us": "Ice Shot",
-            "lang": "冰霜射擊"
+            "lang": "冰霜新星"
         },
         {
             "type": "BaseType",
             "us": "Static Strike",
-            "lang": "充能打擊"
+            "lang": "鋼之裂化"
         },
         {
             "type": "BaseType",
             "us": "Split Arrow",
-            "lang": "分裂箭矢"
+            "lang": "電球"
         },
         {
             "type": "BaseType",
@@ -7136,12 +7066,12 @@
         {
             "type": "BaseType",
             "us": "Faster Attacks Support",
-            "lang": "快速攻擊輔助"
+            "lang": "專家復仇輔助"
         },
         {
             "type": "BaseType",
             "us": "Greater Multiple Projectiles Support",
-            "lang": "高階多重投射輔助"
+            "lang": "高階力量紊亂輔助"
         },
         {
             "type": "BaseType",
@@ -7151,12 +7081,12 @@
         {
             "type": "BaseType",
             "us": "Greater Volley Support",
-            "lang": "高階齊射輔助"
+            "lang": "高階釋放輔助"
         },
         {
             "type": "BaseType",
             "us": "Faster Projectiles Support",
-            "lang": "快速投射輔助"
+            "lang": "快速施放輔助"
         },
         {
             "type": "BaseType",
@@ -7171,7 +7101,7 @@
         {
             "type": "BaseType",
             "us": "Increased Area of Effect Support",
-            "lang": "增加範圍輔助"
+            "lang": "末日厄運輔助"
         },
         {
             "type": "BaseType",
@@ -7196,7 +7126,7 @@
         {
             "type": "BaseType",
             "us": "Righteous Fire",
-            "lang": "正義之火"
+            "lang": "衝擊波"
         },
         {
             "type": "BaseType",
@@ -7206,12 +7136,7 @@
         {
             "type": "BaseType",
             "us": "Discharge",
-            "lang": "解放"
-        },
-        {
-            "type": "BaseType",
-            "us": "Portal",
-            "lang": "傳送門"
+            "lang": "屍體爆破"
         },
         {
             "type": "BaseType",
@@ -7221,32 +7146,32 @@
         {
             "type": "BaseType",
             "us": "Inspiration Support",
-            "lang": "啟發輔助"
+            "lang": "持續時間縮短輔助"
         },
         {
             "type": "BaseType",
             "us": "Increased Critical Strikes Support",
-            "lang": "增加暴擊率輔助"
-        },
-        {
-            "type": "BaseType",
-            "us": "Increased Critical Damage Support",
             "lang": "增加暴擊傷害輔助"
         },
         {
             "type": "BaseType",
+            "us": "Increased Critical Damage Support",
+            "lang": "燃燒傷害輔助"
+        },
+        {
+            "type": "BaseType",
             "us": "Knockback Support",
-            "lang": "擊退輔助"
+            "lang": "力量紊亂輔助"
         },
         {
             "type": "BaseType",
             "us": "Life Leech Support",
-            "lang": "生命偷取輔助"
+            "lang": "擊中生命回復輔助"
         },
         {
             "type": "BaseType",
             "us": "Mana Leech Support",
-            "lang": "魔力偷取輔助"
+            "lang": "魔改箭矢輔助"
         },
         {
             "type": "BaseType",
@@ -7266,47 +7191,47 @@
         {
             "type": "BaseType",
             "us": "Flicker Strike",
-            "lang": "閃現打擊"
+            "lang": "怒焰奔騰"
         },
         {
             "type": "BaseType",
             "us": "Spark",
-            "lang": "電球"
+            "lang": "靈體撕裂"
         },
         {
             "type": "BaseType",
             "us": "Stun Support",
-            "lang": "擊暈輔助"
+            "lang": "注入引導輔助"
         },
         {
             "type": "BaseType",
             "us": "Ice Spear",
-            "lang": "冰矛"
+            "lang": "虹吸陷阱"
         },
         {
             "type": "BaseType",
             "us": "Pierce Support",
-            "lang": "穿透輔助"
+            "lang": "物理轉閃電輔助"
         },
         {
             "type": "BaseType",
             "us": "Trap Support",
-            "lang": "陷阱輔助"
+            "lang": "輸血輔助"
         },
         {
             "type": "BaseType",
             "us": "Raise Spectre",
-            "lang": "喚醒幽魂"
+            "lang": "箭雨"
         },
         {
             "type": "BaseType",
             "us": "Infernal Blow",
-            "lang": "煉獄之擊"
+            "lang": "燒毀"
         },
         {
             "type": "BaseType",
             "us": "Glacial Hammer",
-            "lang": "冰霜之錘"
+            "lang": "冰川之刺"
         },
         {
             "type": "BaseType",
@@ -7321,7 +7246,7 @@
         {
             "type": "BaseType",
             "us": "Shock Nova",
-            "lang": "閃電新星"
+            "lang": "重盾粉碎"
         },
         {
             "type": "BaseType",
@@ -7341,22 +7266,22 @@
         {
             "type": "BaseType",
             "us": "Melee Physical Damage Support",
-            "lang": "近戰物理傷害輔助"
+            "lang": "滿血傷害輔助"
         },
         {
             "type": "BaseType",
             "us": "Item Quantity Support",
-            "lang": "物品數量增幅輔助"
+            "lang": "鋼鐵意志輔助"
         },
         {
             "type": "BaseType",
             "us": "Item Rarity Support",
-            "lang": "物品稀有度增幅輔助"
+            "lang": "物品數量增幅輔助"
         },
         {
             "type": "BaseType",
             "us": "Faster Casting Support",
-            "lang": "快速施放輔助"
+            "lang": "快速攻擊輔助"
         },
         {
             "type": "BaseType",
@@ -7416,7 +7341,7 @@
         {
             "type": "BaseType",
             "us": "Summon Skeletons",
-            "lang": "召喚骷髏"
+            "lang": "召喚巨石魔像"
         },
         {
             "type": "BaseType",
@@ -7456,17 +7381,17 @@
         {
             "type": "BaseType",
             "us": "Heavy Strike",
-            "lang": "沉重之擊"
+            "lang": "寒霜爆"
         },
         {
             "type": "BaseType",
             "us": "Dominating Blow",
-            "lang": "霸氣之擊"
+            "lang": "聖怒"
         },
         {
             "type": "BaseType",
             "us": "Rain of Arrows",
-            "lang": "箭雨"
+            "lang": "盛怒漩渦"
         },
         {
             "type": "BaseType",
@@ -7476,12 +7401,12 @@
         {
             "type": "BaseType",
             "us": "Minion Damage Support",
-            "lang": "召喚物傷害輔助"
+            "lang": "地雷網輔助"
         },
         {
             "type": "BaseType",
             "us": "More Duration Support",
-            "lang": "持續時間延長輔助"
+            "lang": "增加暴擊率輔助"
         },
         {
             "type": "BaseType",
@@ -7496,17 +7421,17 @@
         {
             "type": "BaseType",
             "us": "Minion Speed Support",
-            "lang": "召喚物速度輔助"
+            "lang": "共融輔助"
         },
         {
             "type": "BaseType",
             "us": "Minion Life Support",
-            "lang": "召喚物生命輔助"
+            "lang": "覺醒．召喚物傷害輔助"
         },
         {
             "type": "BaseType",
             "us": "Elemental Damage with Attacks Support",
-            "lang": "元素攻擊傷害輔助"
+            "lang": "易變輔助"
         },
         {
             "type": "BaseType",
@@ -7516,17 +7441,17 @@
         {
             "type": "BaseType",
             "us": "Life Gain on Hit Support",
-            "lang": "擊中生命回復輔助"
+            "lang": "致命劑量輔助"
         },
         {
             "type": "BaseType",
             "us": "Firestorm",
-            "lang": "烈炎風暴"
+            "lang": "炎爆新星地雷"
         },
         {
             "type": "BaseType",
             "us": "Lightning Strike",
-            "lang": "閃電打擊"
+            "lang": "導雷"
         },
         {
             "type": "BaseType",
@@ -7541,22 +7466,22 @@
         {
             "type": "BaseType",
             "us": "Power Siphon",
-            "lang": "力量抽取"
+            "lang": "毒藥"
         },
         {
             "type": "BaseType",
             "us": "Puncture",
-            "lang": "放血"
+            "lang": "力量抽取"
         },
         {
             "type": "BaseType",
             "us": "Lightning Arrow",
-            "lang": "閃電箭矢"
+            "lang": "躍擊"
         },
         {
             "type": "BaseType",
             "us": "Arc",
-            "lang": "電弧"
+            "lang": "幻化武器"
         },
         {
             "type": "BaseType",
@@ -7606,12 +7531,12 @@
         {
             "type": "BaseType",
             "us": "Burning Arrow",
-            "lang": "燃燒箭矢"
+            "lang": "碎骨"
         },
         {
             "type": "BaseType",
             "us": "Elemental Proliferation Support",
-            "lang": "元素擴散輔助"
+            "lang": "元素穿透輔助"
         },
         {
             "type": "BaseType",
@@ -7636,37 +7561,37 @@
         {
             "type": "BaseType",
             "us": "Point Blank Support",
-            "lang": "零點射擊輔助"
+            "lang": "精確輔助"
         },
         {
             "type": "BaseType",
             "us": "Iron Grip Support",
-            "lang": "鋼鐵之握輔助"
+            "lang": "規則逆反輔助"
         },
         {
             "type": "BaseType",
             "us": "Iron Will Support",
-            "lang": "鋼鐵意志輔助"
+            "lang": "鋼鐵之握輔助"
         },
         {
             "type": "BaseType",
             "us": "Damage on Full Life Support",
-            "lang": "滿血傷害輔助"
+            "lang": "肉盾輔助"
         },
         {
             "type": "BaseType",
             "us": "Spell Totem Support",
-            "lang": "法術圖騰輔助"
+            "lang": "覺醒．施放迴響輔助"
         },
         {
             "type": "BaseType",
             "us": "Blastchain Mine Support",
-            "lang": "連鎖爆破地雷輔助"
+            "lang": "啟發輔助"
         },
         {
             "type": "BaseType",
             "us": "Shockwave Totem",
-            "lang": "震波圖騰"
+            "lang": "閃電新星"
         },
         {
             "type": "BaseType",
@@ -7676,7 +7601,7 @@
         {
             "type": "BaseType",
             "us": "Icicle Mine",
-            "lang": "冰雹地雷"
+            "lang": "禁忌儀式"
         },
         {
             "type": "BaseType",
@@ -7686,7 +7611,7 @@
         {
             "type": "BaseType",
             "us": "Bear Trap",
-            "lang": "捕熊陷阱"
+            "lang": "彈幕"
         },
         {
             "type": "BaseType",
@@ -7696,7 +7621,7 @@
         {
             "type": "BaseType",
             "us": "Fire Trap",
-            "lang": "火焰陷阱"
+            "lang": "烈炎風暴"
         },
         {
             "type": "BaseType",
@@ -7711,7 +7636,7 @@
         {
             "type": "BaseType",
             "us": "Ethereal Knives",
-            "lang": "虛空匕首"
+            "lang": "靈魂吸取"
         },
         {
             "type": "BaseType",
@@ -7726,7 +7651,7 @@
         {
             "type": "BaseType",
             "us": "Holy Flame Totem",
-            "lang": "神聖火舌圖騰"
+            "lang": "噴火陷阱"
         },
         {
             "type": "BaseType",
@@ -7736,12 +7661,12 @@
         {
             "type": "BaseType",
             "us": "Ballista Totem Support",
-            "lang": "砲塔圖騰輔助"
+            "lang": "盛怒輔助"
         },
         {
             "type": "BaseType",
             "us": "Fire Penetration Support",
-            "lang": "火焰穿透輔助"
+            "lang": "豢養狂熱輔助"
         },
         {
             "type": "BaseType",
@@ -7751,12 +7676,12 @@
         {
             "type": "BaseType",
             "us": "Lightning Penetration Support",
-            "lang": "閃電穿透輔助"
+            "lang": "活栓輔助"
         },
         {
             "type": "BaseType",
             "us": "Elemental Penetration Support",
-            "lang": "元素穿透輔助"
+            "lang": "覺醒．元素集中輔助"
         },
         {
             "type": "BaseType",
@@ -7771,12 +7696,12 @@
         {
             "type": "BaseType",
             "us": "Fork Support",
-            "lang": "分裂輔助"
+            "lang": "專注引導輔助"
         },
         {
             "type": "BaseType",
             "us": "Returning Projectiles Support",
-            "lang": "投射物返回輔助"
+            "lang": "連鎖爆破地雷輔助"
         },
         {
             "type": "BaseType",
@@ -7796,47 +7721,47 @@
         {
             "type": "BaseType",
             "us": "Incinerate",
-            "lang": "燒毀"
+            "lang": "冰凍陷阱"
         },
         {
             "type": "BaseType",
             "us": "Cyclone",
-            "lang": "旋風斬"
+            "lang": "碎雷電閃"
         },
         {
             "type": "BaseType",
             "us": "Multistrike Support",
-            "lang": "多重打擊輔助"
-        },
-        {
-            "type": "BaseType",
-            "us": "Spell Echo Support",
             "lang": "施放迴響輔助"
         },
         {
             "type": "BaseType",
+            "us": "Spell Echo Support",
+            "lang": "幻影射手輔助"
+        },
+        {
+            "type": "BaseType",
             "us": "Melee Splash Support",
-            "lang": "近戰傷害擴散輔助"
+            "lang": "覺醒．近戰物理傷害輔助"
         },
         {
             "type": "BaseType",
             "us": "Power Charge On Critical Support",
-            "lang": "暴擊獲得暴擊球輔助"
+            "lang": "暴擊苦痛輔助"
         },
         {
             "type": "BaseType",
             "us": "Searing Bond",
-            "lang": "灼熱連結"
+            "lang": "天譴之箭"
         },
         {
             "type": "BaseType",
             "us": "Burning Damage Support",
-            "lang": "燃燒傷害輔助"
+            "lang": "覺醒．增加範圍效果輔助"
         },
         {
             "type": "BaseType",
             "us": "Elemental Army Support",
-            "lang": "元素軍隊輔助"
+            "lang": "擊暈輔助"
         },
         {
             "type": "BaseType",
@@ -7846,7 +7771,7 @@
         {
             "type": "BaseType",
             "us": "Reave",
-            "lang": "衝擊波"
+            "lang": "殭屍復甦"
         },
         {
             "type": "BaseType",
@@ -7861,7 +7786,7 @@
         {
             "type": "BaseType",
             "us": "Multiple Traps Support",
-            "lang": "多重陷阱輔助"
+            "lang": "多重圖騰輔助"
         },
         {
             "type": "BaseType",
@@ -7871,7 +7796,7 @@
         {
             "type": "BaseType",
             "us": "Lightning Trap",
-            "lang": "閃電陷阱"
+            "lang": "鋒雷陷阱"
         },
         {
             "type": "BaseType",
@@ -7881,27 +7806,27 @@
         {
             "type": "BaseType",
             "us": "Endurance Charge on Melee Stun Support",
-            "lang": "近戰擊暈獲得耐力球輔助"
+            "lang": "覺醒．賦予輔助"
         },
         {
             "type": "BaseType",
             "us": "Animate Guardian",
-            "lang": "幻化守衛"
+            "lang": "赦免"
         },
         {
             "type": "BaseType",
             "us": "Spectral Throw",
-            "lang": "靈體投擲"
+            "lang": "盾靈投擲"
         },
         {
             "type": "BaseType",
             "us": "Slower Projectiles Support",
-            "lang": "投射物減速輔助"
+            "lang": "震波輔助"
         },
         {
             "type": "BaseType",
             "us": "Less Duration Support",
-            "lang": "持續時間縮短輔助"
+            "lang": "極速苦痛輔助"
         },
         {
             "type": "BaseType",
@@ -7921,7 +7846,7 @@
         {
             "type": "BaseType",
             "us": "Animate Weapon",
-            "lang": "幻化武器"
+            "lang": "幻化守衛"
         },
         {
             "type": "BaseType",
@@ -7961,22 +7886,22 @@
         {
             "type": "BaseType",
             "us": "Storm Call",
-            "lang": "風暴呼喚"
+            "lang": "風爆"
         },
         {
             "type": "BaseType",
             "us": "Flameblast",
-            "lang": "烈焰爆破"
+            "lang": "火焰陷阱"
         },
         {
             "type": "BaseType",
             "us": "Barrage",
-            "lang": "彈幕"
+            "lang": "天雷之珠"
         },
         {
             "type": "BaseType",
             "us": "Ball Lightning",
-            "lang": "天雷之珠"
+            "lang": "火砲砲塔"
         },
         {
             "type": "BaseType",
@@ -7991,17 +7916,17 @@
         {
             "type": "BaseType",
             "us": "Vicious Projectiles Support",
-            "lang": "猛毒投射物輔助"
+            "lang": "齊射輔助"
         },
         {
             "type": "BaseType",
             "us": "Summon Raging Spirit",
-            "lang": "召喚憤怒狂靈"
+            "lang": "召喚閃電魔像"
         },
         {
             "type": "BaseType",
             "us": "Flame Surge",
-            "lang": "怒焰奔騰"
+            "lang": "神聖火舌圖騰"
         },
         {
             "type": "BaseType",
@@ -8031,7 +7956,7 @@
         {
             "type": "BaseType",
             "us": "Glacial Cascade",
-            "lang": "冰川之刺"
+            "lang": "電光領域"
         },
         {
             "type": "BaseType",
@@ -8046,7 +7971,7 @@
         {
             "type": "BaseType",
             "us": "Vaal Arc",
-            "lang": "瓦爾．電弧"
+            "lang": "瓦爾．幻化武器"
         },
         {
             "type": "BaseType",
@@ -8056,7 +7981,7 @@
         {
             "type": "BaseType",
             "us": "Vaal Burning Arrow",
-            "lang": "瓦爾．燃燒箭矢"
+            "lang": "瓦爾．萎滅"
         },
         {
             "type": "BaseType",
@@ -8076,17 +8001,17 @@
         {
             "type": "BaseType",
             "us": "Vaal Power Siphon",
-            "lang": "瓦爾．力量抽取"
+            "lang": "瓦爾．熔岩之擊"
         },
         {
             "type": "BaseType",
             "us": "Vaal Cyclone",
-            "lang": "瓦爾．旋風斬"
+            "lang": "瓦爾．霜暴"
         },
         {
             "type": "BaseType",
             "us": "Vaal Ice Nova",
-            "lang": "瓦爾．冰霜新星"
+            "lang": "瓦爾．裂地之擊"
         },
         {
             "type": "BaseType",
@@ -8096,22 +8021,22 @@
         {
             "type": "BaseType",
             "us": "Vaal Detonate Dead",
-            "lang": "瓦爾．屍體爆破"
+            "lang": "瓦爾．旋風斬"
         },
         {
             "type": "BaseType",
             "us": "Vaal Ground Slam",
-            "lang": "瓦爾．裂地之擊"
+            "lang": "瓦爾．冰霜之錘"
         },
         {
             "type": "BaseType",
             "us": "Vaal Rain of Arrows",
-            "lang": "瓦爾．箭雨"
+            "lang": "瓦爾．力量抽取"
         },
         {
             "type": "BaseType",
             "us": "Vaal Cold Snap",
-            "lang": "瓦爾．霜暴"
+            "lang": "瓦爾．劈砍"
         },
         {
             "type": "BaseType",
@@ -8121,7 +8046,7 @@
         {
             "type": "BaseType",
             "us": "Vaal Lightning Strike",
-            "lang": "瓦爾．閃電打擊"
+            "lang": "瓦爾．閃電箭矢"
         },
         {
             "type": "BaseType",
@@ -8131,12 +8056,12 @@
         {
             "type": "BaseType",
             "us": "Vaal Double Strike",
-            "lang": "瓦爾．雙重打擊"
+            "lang": "瓦爾．霸氣"
         },
         {
             "type": "BaseType",
             "us": "Vaal Glacial Hammer",
-            "lang": "瓦爾．冰霜之錘"
+            "lang": "瓦爾．閃現打擊"
         },
         {
             "type": "BaseType",
@@ -8161,7 +8086,7 @@
         {
             "type": "BaseType",
             "us": "Molten Strike",
-            "lang": "熔岩之擊"
+            "lang": "魅影射擊"
         },
         {
             "type": "BaseType",
@@ -8205,33 +8130,28 @@
         },
         {
             "type": "BaseType",
-            "us": "...",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
             "us": "Vaal Flameblast",
-            "lang": "瓦爾．烈焰爆破"
+            "lang": "瓦爾．烈炎風暴"
         },
         {
             "type": "BaseType",
             "us": "Pyroclast Mine",
-            "lang": "炎爆新星地雷"
+            "lang": "熾灼奔流"
         },
         {
             "type": "BaseType",
             "us": "Tornado Shot",
-            "lang": "龍捲射擊"
+            "lang": "靈體投擲"
         },
         {
             "type": "BaseType",
             "us": "Vaal Lightning Trap",
-            "lang": "瓦爾．閃電陷阱"
+            "lang": "瓦爾．閃電打擊"
         },
         {
             "type": "BaseType",
             "us": "Generosity Support",
-            "lang": "和善輔助"
+            "lang": "霜法輔助"
         },
         {
             "type": "BaseType",
@@ -8266,7 +8186,7 @@
         {
             "type": "BaseType",
             "us": "Lightning Tendrils",
-            "lang": "電能釋放"
+            "lang": "閃電打擊"
         },
         {
             "type": "BaseType",
@@ -8281,17 +8201,17 @@
         {
             "type": "BaseType",
             "us": "Mirror Arrow",
-            "lang": "魅影射擊"
+            "lang": "閃電陷阱"
         },
         {
             "type": "BaseType",
             "us": "Blink Arrow",
-            "lang": "閃現射擊"
+            "lang": "萎滅"
         },
         {
             "type": "BaseType",
             "us": "Kinetic Blast",
-            "lang": "力量爆破"
+            "lang": "煉獄之擊"
         },
         {
             "type": "BaseType",
@@ -8301,27 +8221,27 @@
         {
             "type": "BaseType",
             "us": "Physical to Lightning Support",
-            "lang": "物理轉閃電輔助"
+            "lang": "猛毒投射物輔助"
         },
         {
             "type": "BaseType",
             "us": "Summon Chaos Golem",
-            "lang": "召喚混沌魔像"
+            "lang": "召喚食腐魔像"
         },
         {
             "type": "BaseType",
             "us": "Summon Ice Golem",
-            "lang": "召喚寒冰魔像"
-        },
-        {
-            "type": "BaseType",
-            "us": "Summon Flame Golem",
             "lang": "召喚烈焰魔像"
         },
         {
             "type": "BaseType",
+            "us": "Summon Flame Golem",
+            "lang": "召喚混沌魔像"
+        },
+        {
+            "type": "BaseType",
             "us": "Summon Lightning Golem",
-            "lang": "召喚閃電魔像"
+            "lang": "召喚寒冰魔像"
         },
         {
             "type": "BaseType",
@@ -8331,7 +8251,7 @@
         {
             "type": "BaseType",
             "us": "Ice Crash",
-            "lang": "寒冰衝擊"
+            "lang": "神聖之錘"
         },
         {
             "type": "BaseType",
@@ -8356,12 +8276,12 @@
         {
             "type": "BaseType",
             "us": "Flame Dash",
-            "lang": "烈焰衝刺"
+            "lang": "烈焰爆破"
         },
         {
             "type": "BaseType",
             "us": "Frost Blades",
-            "lang": "冰霜之刃"
+            "lang": "狂怒"
         },
         {
             "type": "BaseType",
@@ -8371,12 +8291,12 @@
         {
             "type": "BaseType",
             "us": "Fortify Support",
-            "lang": "護體輔助"
+            "lang": "覺醒．分裂輔助"
         },
         {
             "type": "BaseType",
             "us": "Ice Bite Support",
-            "lang": "霜咬輔助"
+            "lang": "邪穢之握輔助"
         },
         {
             "type": "BaseType",
@@ -8386,7 +8306,7 @@
         {
             "type": "BaseType",
             "us": "Innervate Support",
-            "lang": "亢奮輔助"
+            "lang": "氣勢輔助"
         },
         {
             "type": "BaseType",
@@ -8396,12 +8316,12 @@
         {
             "type": "BaseType",
             "us": "Trap and Mine Damage Support",
-            "lang": "陷阱及地雷傷害輔助"
+            "lang": "陷阱輔助"
         },
         {
             "type": "BaseType",
             "us": "Ice Trap",
-            "lang": "冰凍陷阱"
+            "lang": "冰矛"
         },
         {
             "type": "BaseType",
@@ -8411,22 +8331,22 @@
         {
             "type": "BaseType",
             "us": "Galvanic Arrow",
-            "lang": "電流箭矢"
+            "lang": "彈片砲塔"
         },
         {
             "type": "BaseType",
             "us": "Blast Rain",
-            "lang": "爆裂箭雨"
+            "lang": "飛刃風暴"
         },
         {
             "type": "BaseType",
             "us": "Bladefall",
-            "lang": "虛空刀雨"
+            "lang": "劍刃爆破"
         },
         {
             "type": "BaseType",
             "us": "Siege Ballista",
-            "lang": "攻城炮台"
+            "lang": "爆裂陷阱"
         },
         {
             "type": "BaseType",
@@ -8436,7 +8356,7 @@
         {
             "type": "BaseType",
             "us": "Blade Vortex",
-            "lang": "飛刃風暴"
+            "lang": "刀鋒陷阱"
         },
         {
             "type": "BaseType",
@@ -8446,22 +8366,22 @@
         {
             "type": "BaseType",
             "us": "Vaal Blade Vortex",
-            "lang": "瓦爾．飛刃風暴"
+            "lang": "瓦爾．電弧"
         },
         {
             "type": "BaseType",
             "us": "Frost Bomb",
-            "lang": "寒霜爆"
+            "lang": "漩渦"
         },
         {
             "type": "BaseType",
             "us": "Orb of Storms",
-            "lang": "風暴漩渦"
+            "lang": "熔岩之擊"
         },
         {
             "type": "BaseType",
             "us": "Summon Stone Golem",
-            "lang": "召喚巨石魔像"
+            "lang": "召喚聖物"
         },
         {
             "type": "BaseType",
@@ -8471,17 +8391,17 @@
         {
             "type": "BaseType",
             "us": "Critical Strike Affliction Support",
-            "lang": "暴擊苦痛輔助"
+            "lang": "零點射擊輔助"
         },
         {
             "type": "BaseType",
             "us": "Earthquake",
-            "lang": "震地"
+            "lang": "雙持打擊"
         },
         {
             "type": "BaseType",
             "us": "Contagion",
-            "lang": "瘟疫"
+            "lang": "奉獻之路"
         },
         {
             "type": "BaseType",
@@ -8491,17 +8411,17 @@
         {
             "type": "BaseType",
             "us": "Blight",
-            "lang": "萎滅"
+            "lang": "爆裂箭雨"
         },
         {
             "type": "BaseType",
             "us": "Essence Drain",
-            "lang": "靈魂吸取"
+            "lang": "元素打擊"
         },
         {
             "type": "BaseType",
             "us": "Void Manipulation Support",
-            "lang": "虛空操縱輔助"
+            "lang": "罪惡毒素輔助"
         },
         {
             "type": "BaseType",
@@ -8511,7 +8431,7 @@
         {
             "type": "BaseType",
             "us": "Swift Affliction Support",
-            "lang": "極速苦痛輔助"
+            "lang": "砲塔圖騰輔助"
         },
         {
             "type": "BaseType",
@@ -8526,7 +8446,7 @@
         {
             "type": "BaseType",
             "us": "Sunder",
-            "lang": "大地震擊"
+            "lang": "召喚骷髏"
         },
         {
             "type": "BaseType",
@@ -8536,7 +8456,7 @@
         {
             "type": "BaseType",
             "us": "Vortex",
-            "lang": "漩渦"
+            "lang": "霜漣之瞬"
         },
         {
             "type": "BaseType",
@@ -8556,22 +8476,22 @@
         {
             "type": "BaseType",
             "us": "Elemental Focus Support",
-            "lang": "元素集中輔助"
+            "lang": "異界詛咒光環輔助"
         },
         {
             "type": "BaseType",
             "us": "Minefield Support",
-            "lang": "地雷網輔助"
+            "lang": "覺醒．近戰傷害擴散輔助"
         },
         {
             "type": "BaseType",
             "us": "Advanced Traps Support",
-            "lang": "進階陷阱輔助"
+            "lang": "陷阱及地雷傷害輔助"
         },
         {
             "type": "BaseType",
             "us": "Scorching Ray",
-            "lang": "熾灼奔流"
+            "lang": "凜冬之眼"
         },
         {
             "type": "BaseType",
@@ -8586,7 +8506,7 @@
         {
             "type": "BaseType",
             "us": "Ignite Proliferation Support",
-            "lang": "點燃擴散輔助"
+            "lang": "巢裔輔助"
         },
         {
             "type": "BaseType",
@@ -8596,7 +8516,7 @@
         {
             "type": "BaseType",
             "us": "Chance to Poison Support",
-            "lang": "機率中毒輔助"
+            "lang": "多重投射物輔助"
         },
         {
             "type": "BaseType",
@@ -8616,27 +8536,27 @@
         {
             "type": "BaseType",
             "us": "Efficacy Support",
-            "lang": "效能輔助"
+            "lang": "朔望輔助"
         },
         {
             "type": "BaseType",
             "us": "Vile Toxins Support",
-            "lang": "罪惡毒素輔助"
+            "lang": "覺醒．猛毒投射物輔助"
         },
         {
             "type": "BaseType",
             "us": "Maim Support",
-            "lang": "癱瘓輔助"
+            "lang": "詭計輔助"
         },
         {
             "type": "BaseType",
             "us": "Immolate Support",
-            "lang": "犧牲輔助"
+            "lang": "點燃擴散輔助"
         },
         {
             "type": "BaseType",
             "us": "Unbound Ailments Support",
-            "lang": "無邊異能輔助"
+            "lang": "三體輔助"
         },
         {
             "type": "BaseType",
@@ -8646,12 +8566,12 @@
         {
             "type": "BaseType",
             "us": "Ruthless Support",
-            "lang": "殘暴輔助"
+            "lang": "殘破輔助"
         },
         {
             "type": "BaseType",
             "us": "Momentum Support",
-            "lang": "氣勢輔助"
+            "lang": "夜刃輔助"
         },
         {
             "type": "BaseType",
@@ -8666,7 +8586,7 @@
         {
             "type": "BaseType",
             "us": "Storm Burst",
-            "lang": "風爆"
+            "lang": "風暴烙印"
         },
         {
             "type": "BaseType",
@@ -8676,12 +8596,12 @@
         {
             "type": "BaseType",
             "us": "Cremation",
-            "lang": "熔炎送葬"
+            "lang": "瘟疫"
         },
         {
             "type": "BaseType",
             "us": "Bodyswap",
-            "lang": "屍術傳送"
+            "lang": "熔炎送葬"
         },
         {
             "type": "BaseType",
@@ -8691,37 +8611,37 @@
         {
             "type": "BaseType",
             "us": "Tectonic Slam",
-            "lang": "破體之擊"
+            "lang": "神聖橫掃"
         },
         {
             "type": "BaseType",
             "us": "Infused Channelling Support",
-            "lang": "注入引導輔助"
-        },
-        {
-            "type": "BaseType",
-            "us": "Volley Support",
-            "lang": "齊射輔助"
-        },
-        {
-            "type": "BaseType",
-            "us": "Spell Cascade Support",
-            "lang": "秘能爆發輔助"
-        },
-        {
-            "type": "BaseType",
-            "us": "Ancestral Call Support",
             "lang": "先祖怒嚎輔助"
         },
         {
             "type": "BaseType",
+            "us": "Volley Support",
+            "lang": "和平輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Spell Cascade Support",
+            "lang": "魔刃輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Ancestral Call Support",
+            "lang": "法術圖騰輔助"
+        },
+        {
+            "type": "BaseType",
             "us": "Summon Phantasm Support",
-            "lang": "召喚幻影輔助"
+            "lang": "元素軍隊輔助"
         },
         {
             "type": "BaseType",
             "us": "Mirage Archer Support",
-            "lang": "幻影射手輔助"
+            "lang": "召喚物速度輔助"
         },
         {
             "type": "BaseType",
@@ -8736,27 +8656,27 @@
         {
             "type": "BaseType",
             "us": "Explosive Trap",
-            "lang": "爆裂陷阱"
+            "lang": "電流箭矢"
         },
         {
             "type": "BaseType",
             "us": "Siphoning Trap",
-            "lang": "虹吸陷阱"
+            "lang": "冰霜射擊"
         },
         {
             "type": "BaseType",
             "us": "Flamethrower Trap",
-            "lang": "噴火陷阱"
+            "lang": "烈焰爆破"
         },
         {
             "type": "BaseType",
             "us": "Lightning Spire Trap",
-            "lang": "鋒雷陷阱"
+            "lang": "電能釋放"
         },
         {
             "type": "BaseType",
             "us": "Seismic Trap",
-            "lang": "地裂陷阱"
+            "lang": "裂地刺穿"
         },
         {
             "type": "BaseType",
@@ -8766,17 +8686,17 @@
         {
             "type": "BaseType",
             "us": "Vaal Earthquake",
-            "lang": "瓦爾．震地"
+            "lang": "瓦爾．雙重打擊"
         },
         {
             "type": "BaseType",
             "us": "Vaal Blight",
-            "lang": "瓦爾．萎滅"
+            "lang": "瓦爾．飛刃風暴"
         },
         {
             "type": "BaseType",
             "us": "Charged Traps Support",
-            "lang": "陷阱充能輔助"
+            "lang": "霜咬輔助"
         },
         {
             "type": "BaseType",
@@ -8791,27 +8711,27 @@
         {
             "type": "BaseType",
             "us": "Consecrated Path",
-            "lang": "奉獻之路"
+            "lang": "霜暴"
         },
         {
             "type": "BaseType",
             "us": "Smite",
-            "lang": "雷鳴重擊"
+            "lang": "攻城炮台"
         },
         {
             "type": "BaseType",
             "us": "Scourge Arrow",
-            "lang": "天譴之箭"
+            "lang": "淨化烈焰"
         },
         {
             "type": "BaseType",
             "us": "Toxic Rain",
-            "lang": "腐蝕毒雨"
+            "lang": "龍捲射擊"
         },
         {
             "type": "BaseType",
             "us": "Summon Holy Relic",
-            "lang": "召喚聖物"
+            "lang": "召喚奪魂鐮"
         },
         {
             "type": "BaseType",
@@ -8836,12 +8756,12 @@
         {
             "type": "BaseType",
             "us": "Lancing Steel",
-            "lang": "鋼之突刺"
+            "lang": "破空斬"
         },
         {
             "type": "BaseType",
             "us": "Storm Brand",
-            "lang": "風暴烙印"
+            "lang": "風暴術符"
         },
         {
             "type": "BaseType",
@@ -8856,17 +8776,17 @@
         {
             "type": "BaseType",
             "us": "Shattering Steel",
-            "lang": "鋼之碎擊"
+            "lang": "灼熱連結"
         },
         {
             "type": "BaseType",
             "us": "Multiple Totems Support",
-            "lang": "多重圖騰輔助"
+            "lang": "覺醒．多重打擊輔助"
         },
         {
             "type": "BaseType",
             "us": "Armageddon Brand",
-            "lang": "末日烙印"
+            "lang": "寒霜滲透"
         },
         {
             "type": "BaseType",
@@ -8876,47 +8796,42 @@
         {
             "type": "BaseType",
             "us": "Purifying Flame",
-            "lang": "淨化烈焰"
+            "lang": "正義之火"
         },
         {
             "type": "BaseType",
             "us": "Soulrend",
-            "lang": "靈體撕裂"
+            "lang": "雷鳴重擊"
         },
         {
             "type": "BaseType",
             "us": "Bane",
-            "lang": "災厄"
+            "lang": "暗夜血契"
         },
         {
             "type": "BaseType",
             "us": "Stormbind",
-            "lang": "風暴術符"
+            "lang": "充能打擊"
         },
         {
             "type": "BaseType",
             "us": "Divine Ire",
-            "lang": "聖怒"
+            "lang": "神聖爆破"
         },
         {
             "type": "BaseType",
             "us": "Wave of Conviction",
-            "lang": "信念浪湧"
+            "lang": "裂地刺穿"
         },
         {
             "type": "BaseType",
             "us": "Energy Leech Support",
-            "lang": "能量偷取輔助"
+            "lang": "近戰擊暈獲得耐力球輔助"
         },
         {
             "type": "BaseType",
             "us": "Zealotry",
             "lang": "狂熱"
-        },
-        {
-            "type": "BaseType",
-            "us": "[UNUSED] Handcast Rapid Fire",
-            "lang": null
         },
         {
             "type": "BaseType",
@@ -8926,12 +8841,12 @@
         {
             "type": "BaseType",
             "us": "Intensify Support",
-            "lang": "強化輔助"
+            "lang": "釋放輔助"
         },
         {
             "type": "BaseType",
             "us": "Unleash Support",
-            "lang": "釋放輔助"
+            "lang": "聖徒輔助"
         },
         {
             "type": "BaseType",
@@ -8940,28 +8855,13 @@
         },
         {
             "type": "BaseType",
-            "us": "[UNUSED] Bone Armour",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
             "us": "Dash",
             "lang": "幻步"
         },
         {
             "type": "BaseType",
-            "us": "[UNUSED] Quick Block",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
-            "us": "[UNUSED] Replicate",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
             "us": "Bladestorm",
-            "lang": "旋天劍舞"
+            "lang": "虛空刀雨"
         },
         {
             "type": "BaseType",
@@ -8976,17 +8876,12 @@
         {
             "type": "BaseType",
             "us": "Perforate",
-            "lang": "裂地刺穿"
+            "lang": "贖罪烙印"
         },
         {
             "type": "BaseType",
             "us": "Chain Hook",
-            "lang": "奪魂勾索"
-        },
-        {
-            "type": "BaseType",
-            "us": "[UNUSED] Blitz",
-            "lang": null
+            "lang": "燃燒箭矢"
         },
         {
             "type": "BaseType",
@@ -8996,12 +8891,12 @@
         {
             "type": "BaseType",
             "us": "Shockwave Support",
-            "lang": "震波輔助"
+            "lang": "恢復輔助"
         },
         {
             "type": "BaseType",
             "us": "Frostblink",
-            "lang": "霜漣之瞬"
+            "lang": "冰霜之刃"
         },
         {
             "type": "BaseType",
@@ -9016,12 +8911,7 @@
         {
             "type": "BaseType",
             "us": "Impale Support",
-            "lang": "穿刺輔助"
-        },
-        {
-            "type": "BaseType",
-            "us": "[UNUSED] Slice And Dice",
-            "lang": null
+            "lang": "犧牲輔助"
         },
         {
             "type": "BaseType",
@@ -9031,12 +8921,12 @@
         {
             "type": "BaseType",
             "us": "Pulverise Support",
-            "lang": "磨鍊輔助"
+            "lang": "三相爆發輔助"
         },
         {
             "type": "BaseType",
             "us": "Rage Support",
-            "lang": "盛怒輔助"
+            "lang": "火葬輔助"
         },
         {
             "type": "BaseType",
@@ -9046,7 +8936,7 @@
         {
             "type": "BaseType",
             "us": "Summon Carrion Golem",
-            "lang": "召喚食腐魔像"
+            "lang": "暴風雷雨"
         },
         {
             "type": "BaseType",
@@ -9061,7 +8951,7 @@
         {
             "type": "BaseType",
             "us": "Feeding Frenzy Support",
-            "lang": "豢養狂熱輔助"
+            "lang": "快速投射輔助"
         },
         {
             "type": "BaseType",
@@ -9070,18 +8960,13 @@
         },
         {
             "type": "BaseType",
-            "us": "[UNUSED] Serpent Strike",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
             "us": "Nightblade Support",
-            "lang": "夜刃輔助"
+            "lang": "多重陷阱輔助"
         },
         {
             "type": "BaseType",
             "us": "Meat Shield Support",
-            "lang": "肉盾輔助"
+            "lang": "擊中時印記輔助"
         },
         {
             "type": "BaseType",
@@ -9096,7 +8981,7 @@
         {
             "type": "BaseType",
             "us": "High-Impact Mine Support",
-            "lang": "高能地雷輔助"
+            "lang": "咒蟾輔助"
         },
         {
             "type": "BaseType",
@@ -9111,12 +8996,12 @@
         {
             "type": "BaseType",
             "us": "Swift Assembly Support",
-            "lang": "迅速組裝輔助"
+            "lang": "覺醒．極速苦痛輔助"
         },
         {
             "type": "BaseType",
             "us": "Shrapnel Ballista",
-            "lang": "彈片砲塔"
+            "lang": "震波圖騰"
         },
         {
             "type": "BaseType",
@@ -9136,7 +9021,7 @@
         {
             "type": "BaseType",
             "us": "Artillery Ballista",
-            "lang": "火砲砲塔"
+            "lang": "末日烙印"
         },
         {
             "type": "BaseType",
@@ -9161,32 +9046,32 @@
         {
             "type": "BaseType",
             "us": "Awakened Elemental Damage with Attacks Support",
-            "lang": "覺醒．元素攻擊傷害輔助"
+            "lang": "元素攻擊傷害輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Fire Penetration Support",
-            "lang": "覺醒．火焰穿透輔助"
+            "lang": "火焰穿透輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Generosity Support",
-            "lang": "覺醒．和善輔助"
+            "lang": "和善輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Melee Physical Damage Support",
-            "lang": "覺醒．近戰物理傷害輔助"
+            "lang": "近戰物理傷害輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Melee Splash Support",
-            "lang": "覺醒．近戰傷害擴散輔助"
+            "lang": "近戰傷害擴散輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Multistrike Support",
-            "lang": "覺醒．多重打擊輔助"
+            "lang": "多重打擊輔助"
         },
         {
             "type": "BaseType",
@@ -9221,27 +9106,27 @@
         {
             "type": "BaseType",
             "us": "Awakened Fork Support",
-            "lang": "覺醒．分裂輔助"
+            "lang": "分裂輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Greater Multiple Projectiles Support",
-            "lang": "覺醒．高階多重投射輔助"
+            "lang": "高階多重投射輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Swift Affliction Support",
-            "lang": "覺醒．極速苦痛輔助"
+            "lang": "召喚幻影輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Void Manipulation Support",
-            "lang": "覺醒．虛空操縱輔助"
+            "lang": "虛空操縱輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Vicious Projectiles Support",
-            "lang": "覺醒．猛毒投射物輔助"
+            "lang": "瓦爾誘惑輔助"
         },
         {
             "type": "BaseType",
@@ -9276,67 +9161,62 @@
         {
             "type": "BaseType",
             "us": "Awakened Elemental Focus Support",
-            "lang": "覺醒．元素集中輔助"
+            "lang": "元素集中輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Increased Area of Effect Support",
-            "lang": "覺醒．增加範圍效果輔助"
+            "lang": "增加範圍輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Lightning Penetration Support",
-            "lang": "覺醒．閃電穿透輔助"
+            "lang": "閃電穿透輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Minion Damage Support",
-            "lang": "覺醒．召喚物傷害輔助"
+            "lang": "召喚物傷害輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Spell Cascade Support",
-            "lang": "覺醒．秘能爆發輔助"
+            "lang": "秘能爆發輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Spell Echo Support",
-            "lang": "覺醒．施放迴響輔助"
+            "lang": "覺醒．秘能爆發輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Unbound Ailments Support",
-            "lang": "覺醒．無邊異能輔助"
+            "lang": "無邊異能輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Unleash Support",
-            "lang": "覺醒．釋放輔助"
+            "lang": "不潔三體輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Empower Support",
-            "lang": "覺醒．賦予輔助"
+            "lang": "元素擴散輔助"
         },
         {
             "type": "BaseType",
             "us": "Awakened Enlighten Support",
-            "lang": "覺醒．啟蒙輔助"
-        },
-        {
-            "type": "BaseType",
-            "us": "Awakened Enhance Support",
             "lang": "覺醒．增幅輔助"
         },
         {
             "type": "BaseType",
-            "us": "Infernal Legion Support",
-            "lang": "煉獄軍團輔助"
+            "us": "Awakened Enhance Support",
+            "lang": "能量偷取輔助"
         },
         {
             "type": "BaseType",
-            "us": "[UNUSED] Projectile Portal",
-            "lang": null
+            "us": "Infernal Legion Support",
+            "lang": "持續時間延長輔助"
         },
         {
             "type": "BaseType",
@@ -9346,32 +9226,17 @@
         {
             "type": "BaseType",
             "us": "Arcane Cloak",
-            "lang": "背飾：奧秘之力披風"
-        },
-        {
-            "type": "BaseType",
-            "us": "Arcane Cloak",
             "lang": "秘能披風"
         },
         {
             "type": "BaseType",
             "us": "Kinetic Bolt",
-            "lang": "力量穿引"
+            "lang": "力量爆破"
         },
         {
             "type": "BaseType",
             "us": "Blade Blast",
-            "lang": "劍刃爆破"
-        },
-        {
-            "type": "BaseType",
-            "us": "[UNUSED] Blood Whirl",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
-            "us": "[UNUSED] Coiling Assault",
-            "lang": null
+            "lang": "捕熊陷阱"
         },
         {
             "type": "BaseType",
@@ -9386,12 +9251,12 @@
         {
             "type": "BaseType",
             "us": "Second Wind Support",
-            "lang": "恢復輔助"
+            "lang": "輕蔑先鋒輔助"
         },
         {
             "type": "BaseType",
             "us": "Fist of War Support",
-            "lang": "拳霸輔助"
+            "lang": "裂隙輔助"
         },
         {
             "type": "BaseType",
@@ -9411,7 +9276,7 @@
         {
             "type": "BaseType",
             "us": "Penance Brand",
-            "lang": "贖罪烙印"
+            "lang": "風暴漩渦"
         },
         {
             "type": "BaseType",
@@ -9421,7 +9286,7 @@
         {
             "type": "BaseType",
             "us": "Earthshatter",
-            "lang": "碎地重擊"
+            "lang": "震地"
         },
         {
             "type": "BaseType",
@@ -9431,12 +9296,12 @@
         {
             "type": "BaseType",
             "us": "Swiftbrand Support",
-            "lang": "迅速烙印輔助"
+            "lang": "迅速組裝輔助"
         },
         {
             "type": "BaseType",
             "us": "Urgent Orders Support",
-            "lang": "緊急詔令輔助"
+            "lang": "覺醒．釋放輔助"
         },
         {
             "type": "BaseType",
@@ -9451,7 +9316,7 @@
         {
             "type": "BaseType",
             "us": "Crackling Lance",
-            "lang": "碎雷電閃"
+            "lang": "屍術傳送"
         },
         {
             "type": "BaseType",
@@ -9461,7 +9326,7 @@
         {
             "type": "BaseType",
             "us": "Splitting Steel",
-            "lang": "鋼之裂化"
+            "lang": "裂化箭矢"
         },
         {
             "type": "BaseType",
@@ -9476,17 +9341,17 @@
         {
             "type": "BaseType",
             "us": "Impending Doom Support",
-            "lang": "末日厄運輔助"
+            "lang": "穿刺輔助"
         },
         {
             "type": "BaseType",
             "us": "Hexblast",
-            "lang": "咒術枯萎"
+            "lang": "裂地之擊"
         },
         {
             "type": "BaseType",
             "us": "Pinpoint Support",
-            "lang": "精確輔助"
+            "lang": "穿透輔助"
         },
         {
             "type": "BaseType",
@@ -9501,7 +9366,7 @@
         {
             "type": "BaseType",
             "us": "Trinity Support",
-            "lang": "三體輔助"
+            "lang": "創傷輔助"
         },
         {
             "type": "BaseType",
@@ -9526,7 +9391,7 @@
         {
             "type": "BaseType",
             "us": "Exsanguinate",
-            "lang": "抽血"
+            "lang": "爆裂物"
         },
         {
             "type": "BaseType",
@@ -9541,7 +9406,7 @@
         {
             "type": "BaseType",
             "us": "Reap",
-            "lang": "收割"
+            "lang": "閃現射擊"
         },
         {
             "type": "BaseType",
@@ -9556,7 +9421,7 @@
         {
             "type": "BaseType",
             "us": "Lifetap Support",
-            "lang": "活栓輔助"
+            "lang": "生命偷取輔助"
         },
         {
             "type": "BaseType",
@@ -9571,12 +9436,12 @@
         {
             "type": "BaseType",
             "us": "Rage Vortex",
-            "lang": "盛怒漩渦"
+            "lang": "放血"
         },
         {
             "type": "BaseType",
             "us": "Spectral Helix",
-            "lang": "靈體旋武"
+            "lang": "電球"
         },
         {
             "type": "BaseType",
@@ -9586,12 +9451,12 @@
         {
             "type": "BaseType",
             "us": "Earthbreaker Support",
-            "lang": "地破輔助"
+            "lang": "聖潔守望輔助"
         },
         {
             "type": "BaseType",
             "us": "Absolution",
-            "lang": "赦免"
+            "lang": "致命之息"
         },
         {
             "type": "BaseType",
@@ -9601,7 +9466,7 @@
         {
             "type": "BaseType",
             "us": "Forbidden Rite",
-            "lang": "禁忌儀式"
+            "lang": "閃現打擊"
         },
         {
             "type": "BaseType",
@@ -9611,22 +9476,22 @@
         {
             "type": "BaseType",
             "us": "Blade Trap",
-            "lang": "刀鋒陷阱"
+            "lang": "旋天劍舞"
         },
         {
             "type": "BaseType",
             "us": "Storm Rain",
-            "lang": "暴風雷雨"
+            "lang": "風暴呼喚"
         },
         {
             "type": "BaseType",
             "us": "Shield Crush",
-            "lang": "重盾粉碎"
+            "lang": "鋼之碎擊"
         },
         {
             "type": "BaseType",
             "us": "Focused Ballista Support",
-            "lang": "專注砲塔輔助"
+            "lang": "焚木輔助"
         },
         {
             "type": "BaseType",
@@ -9641,32 +9506,27 @@
         {
             "type": "BaseType",
             "us": "Boneshatter",
-            "lang": "碎骨"
+            "lang": "收割"
         },
         {
             "type": "BaseType",
             "us": "Summon Reaper",
-            "lang": "召喚奪魂鐮"
+            "lang": "召喚憤怒狂靈"
         },
         {
             "type": "BaseType",
             "us": "Explosive Concoction",
-            "lang": "爆裂物"
+            "lang": "虛空匕首"
         },
         {
             "type": "BaseType",
             "us": "Eye of Winter",
-            "lang": "凜冬之眼"
+            "lang": "抽血"
         },
         {
             "type": "BaseType",
             "us": "Poisonous Concoction",
-            "lang": "毒藥"
-        },
-        {
-            "type": "BaseType",
-            "us": "[DNT] Call of the Wild",
-            "lang": null
+            "lang": "腐蝕箭矢"
         },
         {
             "type": "BaseType",
@@ -9676,7 +9536,7 @@
         {
             "type": "BaseType",
             "us": "Tornado",
-            "lang": "龍捲風"
+            "lang": "靈體投擲"
         },
         {
             "type": "BaseType",
@@ -9721,17 +9581,17 @@
         {
             "type": "BaseType",
             "us": "Mark On Hit Support",
-            "lang": "擊中時印記輔助"
+            "lang": "魔力偷取輔助"
         },
         {
             "type": "BaseType",
             "us": "Eternal Blessing Support",
-            "lang": "永恆祝福輔助"
+            "lang": "覺醒．啟蒙輔助"
         },
         {
             "type": "BaseType",
             "us": "Overcharge Support",
-            "lang": "超負荷輔助"
+            "lang": "亢奮輔助"
         },
         {
             "type": "BaseType",
@@ -9741,17 +9601,17 @@
         {
             "type": "BaseType",
             "us": "Hex Bloom Support",
-            "lang": "咒術綻放輔助"
+            "lang": "強化輔助"
         },
         {
             "type": "BaseType",
             "us": "Lightning Conduit",
-            "lang": "導雷"
+            "lang": "閃電箭矢"
         },
         {
             "type": "BaseType",
             "us": "Galvanic Field",
-            "lang": "電光領域"
+            "lang": "戰亂．凍結"
         },
         {
             "type": "BaseType",
@@ -9766,22 +9626,22 @@
         {
             "type": "BaseType",
             "us": "Vaal Flicker Strike",
-            "lang": "瓦爾．閃現打擊"
+            "lang": "瓦爾．烈焰爆破"
         },
         {
             "type": "BaseType",
             "us": "Vaal Molten Strike",
-            "lang": "瓦爾．熔岩之擊"
+            "lang": "瓦爾．閃電陷阱"
         },
         {
             "type": "BaseType",
             "us": "Frozen Legion",
-            "lang": "戰亂．凍結"
+            "lang": "寒霜爆"
         },
         {
             "type": "BaseType",
             "us": "Vaal Cleave",
-            "lang": "瓦爾．劈砍"
+            "lang": "瓦爾．刀鋒亂舞"
         },
         {
             "type": "BaseType",
@@ -9791,7 +9651,7 @@
         {
             "type": "BaseType",
             "us": "Vaal Caustic Arrow",
-            "lang": "瓦爾．腐蝕箭矢"
+            "lang": "瓦爾．燃燒箭矢"
         },
         {
             "type": "BaseType",
@@ -9806,42 +9666,42 @@
         {
             "type": "BaseType",
             "us": "Vaal Blade Flurry",
-            "lang": "瓦爾．刀鋒亂舞"
+            "lang": "瓦爾．腐蝕箭矢"
         },
         {
             "type": "BaseType",
             "us": "Vaal Reap",
-            "lang": "瓦爾．收割"
+            "lang": "瓦爾．箭雨"
         },
         {
             "type": "BaseType",
             "us": "Vaal Animate Weapon",
-            "lang": "瓦爾．幻化武器"
-        },
-        {
-            "type": "BaseType",
-            "us": "Vaal Lightning Arrow",
-            "lang": "瓦爾．閃電箭矢"
-        },
-        {
-            "type": "BaseType",
-            "us": "Vaal Absolution",
             "lang": "瓦爾．赦免"
         },
         {
             "type": "BaseType",
-            "us": "Vaal Domination",
-            "lang": "瓦爾．霸氣"
-        },
-        {
-            "type": "BaseType",
-            "us": "Vaal Ice Shot",
+            "us": "Vaal Lightning Arrow",
             "lang": "瓦爾．冰霜射擊"
         },
         {
             "type": "BaseType",
+            "us": "Vaal Absolution",
+            "lang": "腐蝕毒雨"
+        },
+        {
+            "type": "BaseType",
+            "us": "Vaal Domination",
+            "lang": "瓦爾．屍體爆破"
+        },
+        {
+            "type": "BaseType",
+            "us": "Vaal Ice Shot",
+            "lang": "瓦爾．冰霜新星"
+        },
+        {
+            "type": "BaseType",
             "us": "Vaal Firestorm",
-            "lang": "瓦爾．烈炎風暴"
+            "lang": "瓦爾．震地"
         },
         {
             "type": "BaseType",
@@ -9856,12 +9716,12 @@
         {
             "type": "BaseType",
             "us": "Manaforged Arrows Support",
-            "lang": "魔改箭矢輔助"
+            "lang": "癱瘓輔助"
         },
         {
             "type": "BaseType",
             "us": "Prismatic Burst Support",
-            "lang": "三相爆發輔助"
+            "lang": "暴擊獲得暴擊球輔助"
         },
         {
             "type": "BaseType",
@@ -9871,12 +9731,12 @@
         {
             "type": "BaseType",
             "us": "Trauma Support",
-            "lang": "創傷輔助"
+            "lang": "進階陷阱輔助"
         },
         {
             "type": "BaseType",
             "us": "Spellblade Support",
-            "lang": "魔刃輔助"
+            "lang": "投射物減速輔助"
         },
         {
             "type": "BaseType",
@@ -9886,12 +9746,12 @@
         {
             "type": "BaseType",
             "us": "Fresh Meat Support",
-            "lang": "鮮肉輔助"
+            "lang": "陷阱充能輔助"
         },
         {
             "type": "BaseType",
             "us": "Flamewood Support",
-            "lang": "焚木輔助"
+            "lang": "拳霸輔助"
         },
         {
             "type": "BaseType",
@@ -9900,33 +9760,28 @@
         },
         {
             "type": "BaseType",
-            "us": "[UNUSED] Conflagration Support",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
             "us": "Guardian's Blessing Support",
-            "lang": "守護者的祝福輔助"
+            "lang": "高階齊射輔助"
         },
         {
             "type": "BaseType",
             "us": "Sacrifice Support",
-            "lang": "獻祭輔助"
+            "lang": "聖潔妖精輔助"
         },
         {
             "type": "BaseType",
             "us": "Frigid Bond Support",
-            "lang": "冰寒之繫輔助"
+            "lang": "鮮肉輔助"
         },
         {
             "type": "BaseType",
             "us": "Locus Mine Support",
-            "lang": "定位地雷輔助"
+            "lang": "活體閃電輔助"
         },
         {
             "type": "BaseType",
             "us": "Sadism Support",
-            "lang": "虐待輔助"
+            "lang": "獻祭輔助"
         },
         {
             "type": "BaseType",
@@ -9936,7 +9791,7 @@
         {
             "type": "BaseType",
             "us": "Volatility Support",
-            "lang": "易變輔助"
+            "lang": "虛空風暴輔助"
         },
         {
             "type": "BaseType",
@@ -9951,22 +9806,22 @@
         {
             "type": "BaseType",
             "us": "Sacred Wisps Support",
-            "lang": "聖潔妖精輔助"
+            "lang": "殘暴輔助"
         },
         {
             "type": "BaseType",
             "us": "Overexertion Support",
-            "lang": "竭盡全力輔助"
+            "lang": "超負荷輔助"
         },
         {
             "type": "BaseType",
             "us": "Expert Retaliation Support",
-            "lang": "專家復仇輔助"
+            "lang": "典範輔助"
         },
         {
             "type": "BaseType",
             "us": "Rupture Support",
-            "lang": "殘破輔助"
+            "lang": "投射物返回輔助"
         },
         {
             "type": "BaseType",
@@ -10372,11 +10227,6 @@
             "type": "BaseType",
             "us": "Underground River Map",
             "lang": "地底之河"
-        },
-        {
-            "type": "BaseType",
-            "us": "Gardens Map",
-            "lang": "迷宮花園"
         },
         {
             "type": "BaseType",
@@ -10807,21 +10657,6 @@
             "type": "BaseType",
             "us": "Vaal Temple Map",
             "lang": "瓦爾密殿"
-        },
-        {
-            "type": "BaseType",
-            "us": "Harbinger Map",
-            "lang": "神諭之殿．歸徒"
-        },
-        {
-            "type": "BaseType",
-            "us": "Harbinger Map",
-            "lang": "神諭之殿．降師"
-        },
-        {
-            "type": "BaseType",
-            "us": "Harbinger Map",
-            "lang": "神諭之殿．神臨"
         },
         {
             "type": "BaseType",
@@ -14630,26 +14465,6 @@
         },
         {
             "type": "BaseType",
-            "us": "[UNUSED] Heist Test Weapon",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
-            "us": "[UNUSED] Heist Test Tool",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
-            "us": "[UNUSED] Heist Test Utility Equipment",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
-            "us": "[UNUSED] Heist Test Reward Equipment",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
             "us": "Forbidden Contract",
             "lang": "禁忌契約書"
         },
@@ -14687,11 +14502,6 @@
             "type": "BaseType",
             "us": "Tattered Cloak",
             "lang": "破損披風"
-        },
-        {
-            "type": "BaseType",
-            "us": "Hooded Cloak",
-            "lang": "背飾：兜風"
         },
         {
             "type": "BaseType",
@@ -17975,11 +17785,6 @@
         },
         {
             "type": "BaseType",
-            "us": "[DNT] Test Runegraft",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
             "us": "Runegraft of the River",
             "lang": "河川符文之結"
         },
@@ -18035,16 +17840,6 @@
         },
         {
             "type": "BaseType",
-            "us": "[DNT] Arcane Orders Runegraft",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
-            "us": "[DNT] Martial Orders Runegraft",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
             "us": "Runegraft of Time",
             "lang": "時間符文之結"
         },
@@ -18095,18 +17890,8 @@
         },
         {
             "type": "BaseType",
-            "us": "[DNT] Limiting Runegraft",
-            "lang": null
-        },
-        {
-            "type": "BaseType",
             "us": "Runegraft of the Angler",
             "lang": "長竿符文之結"
-        },
-        {
-            "type": "BaseType",
-            "us": "[DNT] Allflame Ember of Rats",
-            "lang": null
         },
         {
             "type": "BaseType",
@@ -18166,7 +17951,7 @@
         {
             "type": "BaseType",
             "us": "Focused Channelling Support",
-            "lang": "專注引導輔助"
+            "lang": "專注砲塔輔助"
         },
         {
             "type": "BaseType",
@@ -18206,7 +17991,7 @@
         {
             "type": "Unique",
             "us": "Redbeak",
-            "lang": "赤紅短刃"
+            "lang": "瓦爾戰刃"
         },
         {
             "type": "Unique",
@@ -18256,7 +18041,7 @@
         {
             "type": "Unique",
             "us": "Silverbranch",
-            "lang": "幻銀之弦"
+            "lang": "銀枝"
         },
         {
             "type": "Unique",
@@ -18296,12 +18081,12 @@
         {
             "type": "Unique",
             "us": "Rigwald's Charge",
-            "lang": "瑞佛的奮戰長劍"
+            "lang": "混響"
         },
         {
             "type": "Unique",
             "us": "Shiversting",
-            "lang": "寒光劍"
+            "lang": "低伏微光"
         },
         {
             "type": "Unique",
@@ -18556,17 +18341,17 @@
         {
             "type": "Unique",
             "us": "Reaper's Pursuit",
-            "lang": "死神的取魂器"
+            "lang": "創域"
         },
         {
             "type": "Unique",
             "us": "Terminus Est",
-            "lang": "行刑之刃"
+            "lang": "塔赫亞的殞落"
         },
         {
             "type": "Unique",
             "us": "Tipua Kaikohuru",
-            "lang": "幽冥之祭"
+            "lang": "破浪者"
         },
         {
             "type": "Unique",
@@ -18651,7 +18436,7 @@
         {
             "type": "Unique",
             "us": "Replica Ungil's Gauche",
-            "lang": "贗品．恩吉爾的叉刃"
+            "lang": "贗品．峽灣之星"
         },
         {
             "type": "Unique",
@@ -18681,12 +18466,12 @@
         {
             "type": "Unique",
             "us": "Quill Rain",
-            "lang": "驟雨之弦"
+            "lang": "逃亡女王"
         },
         {
             "type": "Unique",
             "us": "Replica Quill Rain",
-            "lang": "贗品．驟雨之弦"
+            "lang": "贗品．矛盾對決"
         },
         {
             "type": "Unique",
@@ -18751,7 +18536,7 @@
         {
             "type": "Unique",
             "us": "Replica Infractem",
-            "lang": "贗品．穿雲"
+            "lang": "贗品．裂心刃"
         },
         {
             "type": "Unique",
@@ -18776,7 +18561,7 @@
         {
             "type": "Unique",
             "us": "Taryn's Shiver",
-            "lang": "塔林的顫慄之語"
+            "lang": "砥礪深根"
         },
         {
             "type": "Unique",
@@ -18791,7 +18576,7 @@
         {
             "type": "Unique",
             "us": "The Supreme Truth",
-            "lang": "無上箴言"
+            "lang": "風暴堅牆"
         },
         {
             "type": "Unique",
@@ -18806,12 +18591,12 @@
         {
             "type": "Unique",
             "us": "Mortem Morsu",
-            "lang": "噬魂之牙"
+            "lang": "泣月"
         },
         {
             "type": "Unique",
             "us": "Queen's Decree",
-            "lang": "威嚴之刃"
+            "lang": "重擊之錘"
         },
         {
             "type": "Unique",
@@ -18821,12 +18606,12 @@
         {
             "type": "Unique",
             "us": "The Blood Reaper",
-            "lang": "竭血之鐮"
+            "lang": "黑藤"
         },
         {
             "type": "Unique",
             "us": "Storm Cloud",
-            "lang": "暴雨之弦"
+            "lang": "核星"
         },
         {
             "type": "Unique",
@@ -18846,7 +18631,7 @@
         {
             "type": "Unique",
             "us": "Replica Heartbreaker",
-            "lang": "贗品．裂心刃"
+            "lang": "贗品．收割者"
         },
         {
             "type": "Unique",
@@ -18876,7 +18661,7 @@
         {
             "type": "Unique",
             "us": "Nycta's Lantern",
-            "lang": "奈可妲之燈"
+            "lang": "努羅的豎琴"
         },
         {
             "type": "Unique",
@@ -19051,7 +18836,7 @@
         {
             "type": "Unique",
             "us": "Replica Last Resort",
-            "lang": "贗品．終息"
+            "lang": "贗品．康戈的戰炎"
         },
         {
             "type": "Unique",
@@ -19061,7 +18846,7 @@
         {
             "type": "Unique",
             "us": "Al Dhih",
-            "lang": "鬣犬之牙"
+            "lang": "魅惑"
         },
         {
             "type": "Unique",
@@ -19111,7 +18896,7 @@
         {
             "type": "Unique",
             "us": "Rebuke of the Vaal",
-            "lang": "瓦爾戰刃"
+            "lang": "死神的取魂器"
         },
         {
             "type": "Unique",
@@ -19171,12 +18956,12 @@
         {
             "type": "Unique",
             "us": "Soul Taker",
-            "lang": "開膛斧"
+            "lang": "海妖魅曲"
         },
         {
             "type": "Unique",
             "us": "Replica Soul Taker",
-            "lang": "贗品．開膛斧"
+            "lang": "贗品．驟雨之弦"
         },
         {
             "type": "Unique",
@@ -19241,12 +19026,12 @@
         {
             "type": "Unique",
             "us": "Replica Kongor's Undying Rage",
-            "lang": "贗品．康戈的戰炎"
+            "lang": "贗品．鋼鐵指揮"
         },
         {
             "type": "Unique",
             "us": "The Goddess Scorned",
-            "lang": "女神的怒炎"
+            "lang": "女神的靈縛"
         },
         {
             "type": "Unique",
@@ -19296,7 +19081,7 @@
         {
             "type": "Unique",
             "us": "Replica Windripper",
-            "lang": "贗品．裂風"
+            "lang": "贗品．恩吉爾的叉刃"
         },
         {
             "type": "Unique",
@@ -19311,7 +19096,7 @@
         {
             "type": "Unique",
             "us": "The Goddess Bound",
-            "lang": "女神的靈縛"
+            "lang": "饕餮浪潮"
         },
         {
             "type": "Unique",
@@ -19356,7 +19141,7 @@
         {
             "type": "Unique",
             "us": "Quecholli",
-            "lang": "重擊之錘"
+            "lang": "虹耀之月"
         },
         {
             "type": "Unique",
@@ -19396,7 +19181,7 @@
         {
             "type": "Unique",
             "us": "Replica Wings of Entropy",
-            "lang": "贗品．亂世之翼"
+            "lang": "贗品．裂風"
         },
         {
             "type": "Unique",
@@ -19426,12 +19211,12 @@
         {
             "type": "Unique",
             "us": "Oro's Sacrifice",
-            "lang": "歐羅的貢品"
+            "lang": "東之飾"
         },
         {
             "type": "Unique",
             "us": "Replica Oro's Sacrifice",
-            "lang": "贗品．歐羅的貢品"
+            "lang": "贗品．銀河星雲"
         },
         {
             "type": "Unique",
@@ -19441,7 +19226,7 @@
         {
             "type": "Unique",
             "us": "Prismatic Eclipse",
-            "lang": "虹耀之月"
+            "lang": "誓約"
         },
         {
             "type": "Unique",
@@ -19551,7 +19336,7 @@
         {
             "type": "Unique",
             "us": "Splinter of the Moon",
-            "lang": "碎月"
+            "lang": "脊骨劫奪"
         },
         {
             "type": "Unique",
@@ -19561,17 +19346,17 @@
         {
             "type": "Unique",
             "us": "Rust of Winter",
-            "lang": "霜刃"
+            "lang": "蘿絲之觸"
         },
         {
             "type": "Unique",
             "us": "Ashes of the Sun",
-            "lang": "燼杵"
+            "lang": "阿茲里的刑刃"
         },
         {
             "type": "Unique",
             "us": "Thunder of the Dawn",
-            "lang": "曙雷"
+            "lang": "屈服之死相"
         },
         {
             "type": "Unique",
@@ -19581,7 +19366,7 @@
         {
             "type": "Unique",
             "us": "Relic of the Cycle",
-            "lang": "輪迴之記"
+            "lang": "無盡憤怒"
         },
         {
             "type": "Unique",
@@ -19661,7 +19446,7 @@
         {
             "type": "Unique",
             "us": "The Screaming Eagle",
-            "lang": "鷹嘯"
+            "lang": "災害"
         },
         {
             "type": "Unique",
@@ -19686,7 +19471,7 @@
         {
             "type": "Unique",
             "us": "Replica Fencoil",
-            "lang": "贗品．綠藤"
+            "lang": "贗品．伊爾多恩的擁抱"
         },
         {
             "type": "Unique",
@@ -19706,7 +19491,7 @@
         {
             "type": "Unique",
             "us": "Song of the Sirens",
-            "lang": "海妖魅曲"
+            "lang": "裂舌"
         },
         {
             "type": "Unique",
@@ -19776,7 +19561,7 @@
         {
             "type": "Unique",
             "us": "Pledge of Hands",
-            "lang": "誓約"
+            "lang": "皮斯卡托的慧眼"
         },
         {
             "type": "Unique",
@@ -19816,7 +19601,7 @@
         {
             "type": "Unique",
             "us": "Atziri's Disfavour",
-            "lang": "阿茲里的刑刃"
+            "lang": "阿茲里的統御"
         },
         {
             "type": "Unique",
@@ -19916,7 +19701,7 @@
         {
             "type": "Unique",
             "us": "Scar of Fate",
-            "lang": "命運傷痕"
+            "lang": "食蚜"
         },
         {
             "type": "Unique",
@@ -19971,7 +19756,7 @@
         {
             "type": "Unique",
             "us": "Replica Dreamfeather",
-            "lang": "贗品．幻夢飛羽"
+            "lang": "贗品．寒鋼之刃"
         },
         {
             "type": "Unique",
@@ -19991,7 +19776,7 @@
         {
             "type": "Unique",
             "us": "Apep's Rage",
-            "lang": "艾普之怒"
+            "lang": "艾爾卡莉之牙"
         },
         {
             "type": "Unique",
@@ -20016,12 +19801,12 @@
         {
             "type": "Unique",
             "us": "The Harvest",
-            "lang": "收割者"
+            "lang": "獅鷲"
         },
         {
             "type": "Unique",
             "us": "Replica Harvest",
-            "lang": "贗品．收割者"
+            "lang": "贗品．霜息"
         },
         {
             "type": "Unique",
@@ -20031,7 +19816,7 @@
         {
             "type": "Unique",
             "us": "The Dark Seer",
-            "lang": "黯黑賢者"
+            "lang": "雙人舞"
         },
         {
             "type": "Unique",
@@ -20091,12 +19876,12 @@
         {
             "type": "Unique",
             "us": "Agnerod",
-            "lang": "雷霆聖杖"
+            "lang": "東方雷霆聖杖"
         },
         {
             "type": "Unique",
             "us": "Agnerod East",
-            "lang": "東方雷霆聖杖"
+            "lang": "北方雷霆聖杖"
         },
         {
             "type": "Unique",
@@ -20106,17 +19891,17 @@
         {
             "type": "Unique",
             "us": "The Blood Thorn",
-            "lang": "血棘"
+            "lang": "竭血之鐮"
         },
         {
             "type": "Unique",
             "us": "Replica Blood Thorn",
-            "lang": "贗品．血棘"
+            "lang": "贗品．血謔"
         },
         {
             "type": "Unique",
             "us": "Agnerod North",
-            "lang": "北方雷霆聖杖"
+            "lang": "南方雷霆聖杖"
         },
         {
             "type": "Unique",
@@ -20146,7 +19931,7 @@
         {
             "type": "Unique",
             "us": "Reverberation Rod",
-            "lang": "混響"
+            "lang": "贗品．亂世之翼"
         },
         {
             "type": "Unique",
@@ -20196,7 +19981,7 @@
         {
             "type": "Unique",
             "us": "Null's Inclination",
-            "lang": "虛無之傾"
+            "lang": "里特拿馬乎"
         },
         {
             "type": "Unique",
@@ -20266,7 +20051,7 @@
         {
             "type": "Unique",
             "us": "Agnerod South",
-            "lang": "南方雷霆聖杖"
+            "lang": "西方雷霆聖杖"
         },
         {
             "type": "Unique",
@@ -20331,7 +20116,7 @@
         {
             "type": "Unique",
             "us": "Sire of Shards",
-            "lang": "破碎傳承者"
+            "lang": "辛維塔之毅"
         },
         {
             "type": "Unique",
@@ -20346,7 +20131,7 @@
         {
             "type": "Unique",
             "us": "The Consuming Dark",
-            "lang": "蠶食之闇"
+            "lang": "燒灼器"
         },
         {
             "type": "Unique",
@@ -20361,7 +20146,7 @@
         {
             "type": "Unique",
             "us": "Relentless Fury",
-            "lang": "無盡憤怒"
+            "lang": "災禍之礁"
         },
         {
             "type": "Unique",
@@ -20386,7 +20171,7 @@
         {
             "type": "Unique",
             "us": "The Goddess Unleashed",
-            "lang": "女神的束縛"
+            "lang": "女神的怒炎"
         },
         {
             "type": "Unique",
@@ -20416,12 +20201,12 @@
         {
             "type": "Unique",
             "us": "Ornament of the East",
-            "lang": "東之飾"
+            "lang": "西拉氣流殺"
         },
         {
             "type": "Unique",
             "us": "The Whispering Ice",
-            "lang": "冰點低語"
+            "lang": "蜂巢浪湧"
         },
         {
             "type": "Unique",
@@ -20457,11 +20242,6 @@
             "type": "Unique",
             "us": "Kingmaker",
             "lang": "王者之刃"
-        },
-        {
-            "type": "Unique",
-            "us": "To Dust",
-            "lang": "化為塵土"
         },
         {
             "type": "Unique",
@@ -20836,17 +20616,17 @@
         {
             "type": "Unique",
             "us": "Replica Bloodplay",
-            "lang": "贗品．血謔"
+            "lang": "贗品．苦夢"
         },
         {
             "type": "Unique",
             "us": "Abberath's Horn",
-            "lang": "艾貝拉斯之角"
+            "lang": "談判"
         },
         {
             "type": "Unique",
             "us": "Realmshaper",
-            "lang": "創域"
+            "lang": "魂界終結"
         },
         {
             "type": "Unique",
@@ -20871,7 +20651,7 @@
         {
             "type": "Unique",
             "us": "The Princess",
-            "lang": "女爵"
+            "lang": "學富之筆"
         },
         {
             "type": "Unique",
@@ -20896,7 +20676,7 @@
         {
             "type": "Unique",
             "us": "The Stormheart",
-            "lang": "風暴之眼"
+            "lang": "熾炎之使"
         },
         {
             "type": "Unique",
@@ -20986,12 +20766,12 @@
         {
             "type": "Unique",
             "us": "Allure",
-            "lang": "魅惑"
+            "lang": "增幅杖"
         },
         {
             "type": "Unique",
             "us": "Replica Allure",
-            "lang": "贗品．魅惑"
+            "lang": "贗品．超越壁壘"
         },
         {
             "type": "Unique",
@@ -21046,7 +20826,7 @@
         {
             "type": "Unique",
             "us": "Agnerod West",
-            "lang": "西方雷霆聖杖"
+            "lang": "漢恩的期許"
         },
         {
             "type": "Unique",
@@ -21106,7 +20886,7 @@
         {
             "type": "Unique",
             "us": "Roth's Reach",
-            "lang": "蘿絲之觸"
+            "lang": "裂隙"
         },
         {
             "type": "Unique",
@@ -21181,7 +20961,7 @@
         {
             "type": "Unique",
             "us": "Spine of the First Claimant",
-            "lang": "先驅之脊"
+            "lang": "鑄影"
         },
         {
             "type": "Unique",
@@ -21206,7 +20986,7 @@
         {
             "type": "Unique",
             "us": "The Dancing Dervish",
-            "lang": "狂舞德爾維希"
+            "lang": "甲殼之喚"
         },
         {
             "type": "Unique",
@@ -21236,7 +21016,7 @@
         {
             "type": "Unique",
             "us": "Replica Iron Commander",
-            "lang": "贗品．鋼鐵指揮"
+            "lang": "贗品．茵斯布雷之刃"
         },
         {
             "type": "Unique",
@@ -21256,7 +21036,7 @@
         {
             "type": "Unique",
             "us": "Singularity",
-            "lang": "奇異"
+            "lang": "幻銀之弦"
         },
         {
             "type": "Unique",
@@ -21266,7 +21046,7 @@
         {
             "type": "Unique",
             "us": "Replica Bitterdream",
-            "lang": "贗品．苦夢"
+            "lang": "贗品．魅惑"
         },
         {
             "type": "Unique",
@@ -21316,12 +21096,12 @@
         {
             "type": "Unique",
             "us": "Rigwald's Savagery",
-            "lang": "野性瑞佛"
+            "lang": "瑞佛統帥"
         },
         {
             "type": "Unique",
             "us": "Rigwald's Command",
-            "lang": "瑞佛統帥"
+            "lang": "瑞佛的奮戰長劍"
         },
         {
             "type": "Unique",
@@ -21361,12 +21141,7 @@
         {
             "type": "Unique",
             "us": "Ngamahu's Flame",
-            "lang": "里特拿馬乎"
-        },
-        {
-            "type": "Unique",
-            "us": "WIP Stone Flask",
-            "lang": null
+            "lang": "銀河眾星"
         },
         {
             "type": "Unique",
@@ -21386,12 +21161,12 @@
         {
             "type": "Unique",
             "us": "Advancing Fortress",
-            "lang": "超越壁壘"
+            "lang": "雷霆聖杖"
         },
         {
             "type": "Unique",
             "us": "Replica Advancing Fortress",
-            "lang": "贗品．超越壁壘"
+            "lang": "古典冥約"
         },
         {
             "type": "Unique",
@@ -21436,7 +21211,7 @@
         {
             "type": "Unique",
             "us": "Replica Trypanon",
-            "lang": "贗品．裂顱"
+            "lang": "贗品．暴風之鋼"
         },
         {
             "type": "Unique",
@@ -21456,17 +21231,17 @@
         {
             "type": "Unique",
             "us": "Replica Frostbreath",
-            "lang": "贗品．霜息"
+            "lang": "贗品．綠藤"
         },
         {
             "type": "Unique",
             "us": "The Tempestuous Steel",
-            "lang": "暴風之鋼"
+            "lang": "暴風雨"
         },
         {
             "type": "Unique",
             "us": "Replica Tempestuous Steel",
-            "lang": "贗品．暴風之鋼"
+            "lang": "贗品．開膛斧"
         },
         {
             "type": "Unique",
@@ -21476,12 +21251,12 @@
         {
             "type": "Unique",
             "us": "Ashcaller",
-            "lang": "灰燼行者"
+            "lang": "燼杵"
         },
         {
             "type": "Unique",
             "us": "Reefbane",
-            "lang": "災禍之礁"
+            "lang": "赤紅短刃"
         },
         {
             "type": "Unique",
@@ -21536,7 +21311,7 @@
         {
             "type": "Unique",
             "us": "Rive",
-            "lang": "裂隙"
+            "lang": "野性瑞佛"
         },
         {
             "type": "Unique",
@@ -21561,7 +21336,7 @@
         {
             "type": "Unique",
             "us": "Nuro's Harp",
-            "lang": "努羅的豎琴"
+            "lang": "虛無之傾"
         },
         {
             "type": "Unique",
@@ -21626,7 +21401,7 @@
         {
             "type": "Unique",
             "us": "Replica Innsbury Edge",
-            "lang": "贗品．茵斯布雷之刃"
+            "lang": "贗品．穿雲"
         },
         {
             "type": "Unique",
@@ -21686,7 +21461,7 @@
         {
             "type": "Unique",
             "us": "Scaeva",
-            "lang": "食蚜"
+            "lang": "血腥之躍"
         },
         {
             "type": "Unique",
@@ -21816,7 +21591,7 @@
         {
             "type": "Unique",
             "us": "Reach of the Council",
-            "lang": "議會之觸"
+            "lang": "七日鋒"
         },
         {
             "type": "Unique",
@@ -21881,12 +21656,12 @@
         {
             "type": "Unique",
             "us": "The Gryphon",
-            "lang": "獅鷲"
+            "lang": "灰風"
         },
         {
             "type": "Unique",
             "us": "The Cauteriser",
-            "lang": "燒灼器"
+            "lang": "沉重陰影"
         },
         {
             "type": "Unique",
@@ -21896,12 +21671,12 @@
         {
             "type": "Unique",
             "us": "Silverbough",
-            "lang": "銀枝"
+            "lang": "罪孽嗜者之示"
         },
         {
             "type": "Unique",
             "us": "The Tempest",
-            "lang": "暴風雨"
+            "lang": "湧浪之思想"
         },
         {
             "type": "Unique",
@@ -21911,17 +21686,17 @@
         {
             "type": "Unique",
             "us": "Amplification Rod",
-            "lang": "增幅杖"
+            "lang": "艾普之怒"
         },
         {
             "type": "Unique",
             "us": "Realm Ender",
-            "lang": "魂界終結"
+            "lang": "議會之觸"
         },
         {
             "type": "Unique",
             "us": "Queen's Escape",
-            "lang": "逃亡女王"
+            "lang": "威嚴之刃"
         },
         {
             "type": "Unique",
@@ -21961,7 +21736,7 @@
         {
             "type": "Unique",
             "us": "Razor of the Seventh Sun",
-            "lang": "七日鋒"
+            "lang": "萊基亞塔的舞步"
         },
         {
             "type": "Unique",
@@ -21971,7 +21746,7 @@
         {
             "type": "Unique",
             "us": "Slivertongue",
-            "lang": "裂舌"
+            "lang": "墜天者"
         },
         {
             "type": "Unique",
@@ -21986,7 +21761,7 @@
         {
             "type": "Unique",
             "us": "The Scourge",
-            "lang": "災害"
+            "lang": "救世主"
         },
         {
             "type": "Unique",
@@ -21996,7 +21771,7 @@
         {
             "type": "Unique",
             "us": "Starforge",
-            "lang": "核星"
+            "lang": "喚星者"
         },
         {
             "type": "Unique",
@@ -22231,7 +22006,7 @@
         {
             "type": "Unique",
             "us": "Severed in Sleep",
-            "lang": "離異夢寐"
+            "lang": "瑟雷的傑作"
         },
         {
             "type": "Unique",
@@ -22321,7 +22096,7 @@
         {
             "type": "Unique",
             "us": "Shade of Solaris",
-            "lang": "日耀之影"
+            "lang": "離異夢寐"
         },
         {
             "type": "Unique",
@@ -22356,7 +22131,7 @@
         {
             "type": "Unique",
             "us": "Replica Duskdawn",
-            "lang": "贗品．宵曉"
+            "lang": "贗品．幻夢飛羽"
         },
         {
             "type": "Unique",
@@ -22366,7 +22141,7 @@
         {
             "type": "Unique",
             "us": "Arakaali's Fang",
-            "lang": "艾爾卡莉之牙"
+            "lang": "阿布里斯"
         },
         {
             "type": "Unique",
@@ -22491,7 +22266,7 @@
         {
             "type": "Unique",
             "us": "Tidebreaker",
-            "lang": "破浪者"
+            "lang": "曙雷"
         },
         {
             "type": "Unique",
@@ -22576,7 +22351,7 @@
         {
             "type": "Unique",
             "us": "Ahn's Might",
-            "lang": "漢恩的期許"
+            "lang": "鬣犬之牙"
         },
         {
             "type": "Unique",
@@ -22631,7 +22406,7 @@
         {
             "type": "Unique",
             "us": "The Rippling Thoughts",
-            "lang": "漣漪冥想"
+            "lang": "紅刃"
         },
         {
             "type": "Unique",
@@ -22681,12 +22456,12 @@
         {
             "type": "Unique",
             "us": "The Wasp Nest",
-            "lang": "蜂巢浪湧"
+            "lang": "暴風之鋼"
         },
         {
             "type": "Unique",
             "us": "Taproot",
-            "lang": "砥礪深根"
+            "lang": "瓦爾之序"
         },
         {
             "type": "Unique",
@@ -22716,7 +22491,7 @@
         {
             "type": "Unique",
             "us": "The Enmity Divine",
-            "lang": "惡言聖語"
+            "lang": "瀆染髒盃"
         },
         {
             "type": "Unique",
@@ -22931,7 +22706,7 @@
         {
             "type": "Unique",
             "us": "Oni-Goroshi",
-            "lang": "西拉氣流殺"
+            "lang": "抹滅"
         },
         {
             "type": "Unique",
@@ -22976,7 +22751,7 @@
         {
             "type": "Unique",
             "us": "Arborix",
-            "lang": "阿布里斯"
+            "lang": "灰燼行者"
         },
         {
             "type": "Unique",
@@ -23026,7 +22801,7 @@
         {
             "type": "Unique",
             "us": "Nebuloch",
-            "lang": "銀河眾星"
+            "lang": "銀河星雲"
         },
         {
             "type": "Unique",
@@ -23036,7 +22811,7 @@
         {
             "type": "Unique",
             "us": "Shimmeron",
-            "lang": "低伏微光"
+            "lang": "日耀之影"
         },
         {
             "type": "Unique",
@@ -23101,12 +22876,12 @@
         {
             "type": "Unique",
             "us": "Soulwrest",
-            "lang": "鑄影"
+            "lang": "開膛斧"
         },
         {
             "type": "Unique",
             "us": "Sinvicta's Mettle",
-            "lang": "辛維塔之毅"
+            "lang": "奇異"
         },
         {
             "type": "Unique",
@@ -23276,7 +23051,7 @@
         {
             "type": "Unique",
             "us": "Panquetzaliztli",
-            "lang": "噸擊之錘"
+            "lang": "歐羅的貢品"
         },
         {
             "type": "Unique",
@@ -23286,7 +23061,7 @@
         {
             "type": "Unique",
             "us": "The Stormwall",
-            "lang": "風暴堅牆"
+            "lang": "風暴之眼"
         },
         {
             "type": "Unique",
@@ -23346,7 +23121,7 @@
         {
             "type": "Unique",
             "us": "Sanguine Gambol",
-            "lang": "血腥之躍"
+            "lang": "霜刃"
         },
         {
             "type": "Unique",
@@ -23366,7 +23141,7 @@
         {
             "type": "Unique",
             "us": "The Dancing Duo",
-            "lang": "雙人舞"
+            "lang": "狂舞德爾維希"
         },
         {
             "type": "Unique",
@@ -23516,7 +23291,7 @@
         {
             "type": "Unique",
             "us": "Replica Earendel's Embrace",
-            "lang": "贗品．伊爾多恩的擁抱"
+            "lang": "贗品．宵曉"
         },
         {
             "type": "Unique",
@@ -23546,7 +23321,7 @@
         {
             "type": "Unique",
             "us": "The Grey Spire",
-            "lang": "斑駁蒼杖"
+            "lang": "黃金詐術師"
         },
         {
             "type": "Unique",
@@ -23731,17 +23506,17 @@
         {
             "type": "Unique",
             "us": "The Crimson Storm",
-            "lang": "緋紅風暴"
+            "lang": "蠶食之闇"
         },
         {
             "type": "Unique",
             "us": "Paradoxica",
-            "lang": "矛盾對決"
+            "lang": "噸擊之錘"
         },
         {
             "type": "Unique",
             "us": "Replica Paradoxica",
-            "lang": "贗品．矛盾對決"
+            "lang": "贗品．歐羅的貢品"
         },
         {
             "type": "Unique",
@@ -23776,12 +23551,12 @@
         {
             "type": "Unique",
             "us": "Nebulis",
-            "lang": "銀河星雲"
+            "lang": "奪名"
         },
         {
             "type": "Unique",
             "us": "Replica Nebulis",
-            "lang": "贗品．銀河星雲"
+            "lang": "贗品．冥約"
         },
         {
             "type": "Unique",
@@ -23906,7 +23681,7 @@
         {
             "type": "Unique",
             "us": "Sign of the Sin Eater",
-            "lang": "罪孽嗜者之示"
+            "lang": "寒光劍"
         },
         {
             "type": "Unique",
@@ -24031,7 +23806,7 @@
         {
             "type": "Unique",
             "us": "Replica Cold Iron Point",
-            "lang": "贗品．寒鋼之刃"
+            "lang": "贗品．血棘"
         },
         {
             "type": "Unique",
@@ -24116,7 +23891,7 @@
         {
             "type": "Unique",
             "us": "The Black Cane",
-            "lang": "黑藤"
+            "lang": "希望之終"
         },
         {
             "type": "Unique",
@@ -24146,7 +23921,7 @@
         {
             "type": "Unique",
             "us": "The Saviour",
-            "lang": "救世主"
+            "lang": "時間之砂"
         },
         {
             "type": "Unique",
@@ -24162,11 +23937,6 @@
             "type": "Unique",
             "us": "Eye of Malice",
             "lang": "邪眼"
-        },
-        {
-            "type": "Unique",
-            "us": "Terror",
-            "lang": "恐懼"
         },
         {
             "type": "Unique",
@@ -24295,11 +24065,6 @@
         },
         {
             "type": "Unique",
-            "us": "[UNUSED] Magnetic Ward",
-            "lang": null
-        },
-        {
-            "type": "Unique",
             "us": "Abhorrent Interrogation",
             "lang": "悖逆審訊"
         },
@@ -24371,12 +24136,12 @@
         {
             "type": "Unique",
             "us": "The Surging Thoughts",
-            "lang": "湧浪之思想"
+            "lang": "無上箴言"
         },
         {
             "type": "Unique",
             "us": "The Yielding Mortality",
-            "lang": "屈服之死相"
+            "lang": "命定之風"
         },
         {
             "type": "Unique",
@@ -24405,13 +24170,8 @@
         },
         {
             "type": "Unique",
-            "us": "[UNUSED] Unique Heist Contract",
-            "lang": null
-        },
-        {
-            "type": "Unique",
             "us": "The Iron Mass",
-            "lang": "鐵塊"
+            "lang": "隱藏之劍"
         },
         {
             "type": "Unique",
@@ -24441,7 +24201,7 @@
         {
             "type": "Unique",
             "us": "Actum",
-            "lang": "談判"
+            "lang": "超越壁壘"
         },
         {
             "type": "Unique",
@@ -24471,7 +24231,7 @@
         {
             "type": "Unique",
             "us": "The Hidden Blade",
-            "lang": "隱藏之劍"
+            "lang": "收割者"
         },
         {
             "type": "Unique",
@@ -24491,7 +24251,7 @@
         {
             "type": "Unique",
             "us": "The Fulcrum",
-            "lang": "支點"
+            "lang": "希望之焰"
         },
         {
             "type": "Unique",
@@ -24716,7 +24476,7 @@
         {
             "type": "Unique",
             "us": "Atziri's Rule",
-            "lang": "阿茲里的統御"
+            "lang": "相星占卜"
         },
         {
             "type": "Unique",
@@ -24866,12 +24626,12 @@
         {
             "type": "Unique",
             "us": "The Annihilating Light",
-            "lang": "毀滅白光"
+            "lang": "行刑之刃"
         },
         {
             "type": "Unique",
             "us": "The Gluttonous Tide",
-            "lang": "饕餮浪潮"
+            "lang": "風水輪迴"
         },
         {
             "type": "Unique",
@@ -25156,7 +24916,7 @@
         {
             "type": "Unique",
             "us": "The Winds of Fate",
-            "lang": "命定之風"
+            "lang": "冰點低語"
         },
         {
             "type": "Unique",
@@ -25316,12 +25076,12 @@
         {
             "type": "Unique",
             "us": "The Geomantic Gyre",
-            "lang": "風水輪迴"
+            "lang": "支點"
         },
         {
             "type": "Unique",
             "us": "The Redblade",
-            "lang": "紅刃"
+            "lang": "女爵"
         },
         {
             "type": "Unique",
@@ -25341,7 +25101,7 @@
         {
             "type": "Unique",
             "us": "Rakiata's Dance",
-            "lang": "萊基亞塔的舞步"
+            "lang": "驟雨之弦"
         },
         {
             "type": "Unique",
@@ -25426,7 +25186,7 @@
         {
             "type": "Unique",
             "us": "The Burden of Shadows",
-            "lang": "沉重陰影"
+            "lang": "血棘"
         },
         {
             "type": "Unique",
@@ -25441,7 +25201,7 @@
         {
             "type": "Unique",
             "us": "Nametaker",
-            "lang": "奪名"
+            "lang": "神秘的折射器"
         },
         {
             "type": "Unique",
@@ -25621,7 +25381,7 @@
         {
             "type": "Unique",
             "us": "The Living Blade",
-            "lang": "生者之刃"
+            "lang": "鐵塊"
         },
         {
             "type": "Unique",
@@ -25631,7 +25391,7 @@
         {
             "type": "Unique",
             "us": "Tawhoa's Felling",
-            "lang": "塔赫亞的殞落"
+            "lang": "塔林的顫慄之語"
         },
         {
             "type": "Unique",
@@ -25646,12 +25406,7 @@
         {
             "type": "Unique",
             "us": "Serle's Masterwork",
-            "lang": "瑟雷的傑作"
-        },
-        {
-            "type": "Unique",
-            "us": "[DNT] Unleash Power Staff",
-            "lang": null
+            "lang": "命運傷痕"
         },
         {
             "type": "Unique",
@@ -25677,21 +25432,6 @@
             "type": "Unique",
             "us": "Grasping Nightshade",
             "lang": "束縛夜影"
-        },
-        {
-            "type": "Unique",
-            "us": "[DNT] Atlas Relic Keystone",
-            "lang": null
-        },
-        {
-            "type": "Unique",
-            "us": "[DNT] Atlas Relic Block League",
-            "lang": null
-        },
-        {
-            "type": "Unique",
-            "us": "[DNT] Atlas Relic Free Space",
-            "lang": null
         },
         {
             "type": "Unique",
@@ -25911,7 +25651,7 @@
         {
             "type": "Unique",
             "us": "Starcaller",
-            "lang": "喚星者"
+            "lang": "碎月"
         },
         {
             "type": "Unique",
@@ -25961,7 +25701,7 @@
         {
             "type": "Unique",
             "us": "Mystic Refractor",
-            "lang": "神秘的折射器"
+            "lang": "噬魂之牙"
         },
         {
             "type": "Unique",
@@ -26075,33 +25815,8 @@
         },
         {
             "type": "Unique",
-            "us": "[DNT] Battery of Yixavim",
-            "lang": null
-        },
-        {
-            "type": "Unique",
-            "us": "[DNT] The Dented Plate",
-            "lang": null
-        },
-        {
-            "type": "Unique",
-            "us": "[DNT] Ancestral Proclamation",
-            "lang": null
-        },
-        {
-            "type": "Unique",
             "us": "The Arkhon's Tools",
             "lang": "執政官的工具"
-        },
-        {
-            "type": "Unique",
-            "us": "[DNT] Path of Pain",
-            "lang": null
-        },
-        {
-            "type": "Unique",
-            "us": "[DNT] Pace of Violence",
-            "lang": null
         },
         {
             "type": "Unique",
@@ -26115,16 +25830,6 @@
         },
         {
             "type": "Unique",
-            "us": "[DNT] The Packmaster",
-            "lang": null
-        },
-        {
-            "type": "Unique",
-            "us": "[DNT] The Bell Ringer",
-            "lang": null
-        },
-        {
-            "type": "Unique",
             "us": "Bound By Destiny",
             "lang": "被命運束縛"
         },
@@ -26135,16 +25840,6 @@
         },
         {
             "type": "Monster",
-            "us": "Saqawine Rhoa",
-            "lang": "斯卡沃恐喙鳥"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Tiger Alpha",
-            "lang": "費爾羅猛虎幻獸"
-        },
-        {
-            "type": "Monster",
             "us": "Farric Tiger Alpha",
             "lang": "費爾羅猛虎幻獸"
         },
@@ -26152,21 +25847,6 @@
             "type": "Monster",
             "us": "Farric Flame Hellion Alpha",
             "lang": "費爾羅烈焰犬幻獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Flame Hellion Alpha",
-            "lang": "費爾羅烈焰犬幻獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Frost Hellion Alpha",
-            "lang": "費爾羅冰霜犬幻獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Frost Hellion Alpha",
-            "lang": "費爾羅冰霜犬幻獸"
         },
         {
             "type": "Monster",
@@ -26180,23 +25860,8 @@
         },
         {
             "type": "Monster",
-            "us": "Farric Lynx Alpha",
-            "lang": "費爾羅山貓幻獸"
-        },
-        {
-            "type": "Monster",
             "us": "Farric Chieftain",
             "lang": "費爾羅酋長"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Chieftain",
-            "lang": "費爾羅酋長"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Ape",
-            "lang": "費爾羅狂猿"
         },
         {
             "type": "Monster",
@@ -26210,23 +25875,8 @@
         },
         {
             "type": "Monster",
-            "us": "Farric Goatman",
-            "lang": "費爾羅羊人"
-        },
-        {
-            "type": "Monster",
             "us": "Farric Wolf Alpha",
             "lang": "費爾羅惡狼幻獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Wolf Alpha",
-            "lang": "費爾羅惡狼幻獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Magma Hound",
-            "lang": "費爾羅岩漿獵犬"
         },
         {
             "type": "Monster",
@@ -26240,28 +25890,8 @@
         },
         {
             "type": "Monster",
-            "us": "Farric Pit Hound",
-            "lang": "費爾羅坑穴獵犬"
-        },
-        {
-            "type": "Monster",
             "us": "Farric Gargantuan",
             "lang": "費爾羅巨人"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Gargantuan",
-            "lang": "費爾羅巨人"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Gargantuan",
-            "lang": "費爾羅巨人"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Ursa",
-            "lang": "費爾羅暴熊"
         },
         {
             "type": "Monster",
@@ -26275,28 +25905,8 @@
         },
         {
             "type": "Monster",
-            "us": "Farric Taurus",
-            "lang": "費爾羅金牛人"
-        },
-        {
-            "type": "Monster",
             "us": "Farric Goliath",
             "lang": "費爾羅巨獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Goliath",
-            "lang": "費爾羅巨獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Farric Goliath",
-            "lang": "費爾羅巨獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Saqawine Retch",
-            "lang": "斯卡沃反芻鳥"
         },
         {
             "type": "Monster",
@@ -26310,16 +25920,6 @@
         },
         {
             "type": "Monster",
-            "us": "Saqawine Vulture",
-            "lang": "斯卡沃禿鷹"
-        },
-        {
-            "type": "Monster",
-            "us": "Saqawine Rhex",
-            "lang": "斯卡沃雛鳥"
-        },
-        {
-            "type": "Monster",
             "us": "Saqawine Rhex",
             "lang": "斯卡沃雛鳥"
         },
@@ -26327,26 +25927,6 @@
             "type": "Monster",
             "us": "Saqawine Cobra",
             "lang": "斯卡沃眼鏡蛇"
-        },
-        {
-            "type": "Monster",
-            "us": "Saqawine Cobra",
-            "lang": "斯卡沃眼鏡蛇"
-        },
-        {
-            "type": "Monster",
-            "us": "Saqawine Cobra",
-            "lang": "斯卡沃眼鏡蛇"
-        },
-        {
-            "type": "Monster",
-            "us": "Saqawine Blood Viper",
-            "lang": "斯卡沃噬血毒蛇"
-        },
-        {
-            "type": "Monster",
-            "us": "Saqawine Blood Viper",
-            "lang": "斯卡沃噬血毒蛇"
         },
         {
             "type": "Monster",
@@ -26360,21 +25940,6 @@
         },
         {
             "type": "Monster",
-            "us": "Saqawine Chimeral",
-            "lang": "斯卡沃龍蜥"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Queen",
-            "lang": "菲恩絲女皇"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Queen",
-            "lang": "菲恩絲女皇"
-        },
-        {
-            "type": "Monster",
             "us": "Fenumal Queen",
             "lang": "菲恩絲女皇"
         },
@@ -26385,38 +25950,8 @@
         },
         {
             "type": "Monster",
-            "us": "Fenumal Scrabbler",
-            "lang": "菲恩絲搗亂者"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Scrabbler",
-            "lang": "菲恩絲搗亂者"
-        },
-        {
-            "type": "Monster",
             "us": "Fenumal Devourer",
             "lang": "菲恩絲吞噬獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Devourer",
-            "lang": "菲恩絲吞噬獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Devourer",
-            "lang": "菲恩絲吞噬獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Plagued Arachnid",
-            "lang": "菲恩絲疫病蜘蛛"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Plagued Arachnid",
-            "lang": "菲恩絲疫病蜘蛛"
         },
         {
             "type": "Monster",
@@ -26430,16 +25965,6 @@
         },
         {
             "type": "Monster",
-            "us": "Fenumal Hybrid Arachnid",
-            "lang": "菲恩絲混血蜘蛛"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Widow",
-            "lang": "菲恩絲黑寡婦"
-        },
-        {
-            "type": "Monster",
             "us": "Fenumal Widow",
             "lang": "菲恩絲黑寡婦"
         },
@@ -26447,36 +25972,6 @@
             "type": "Monster",
             "us": "Fenumal Scorpion",
             "lang": "菲恩絲毒蠍"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Scorpion",
-            "lang": "菲恩絲毒蠍"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Scorpion",
-            "lang": "菲恩絲毒蠍"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumal Scorpion",
-            "lang": "菲恩絲毒蠍"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Vassal",
-            "lang": "奎爾珊之奴"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Vassal",
-            "lang": "奎爾珊之奴"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Vassal",
-            "lang": "奎爾珊之奴"
         },
         {
             "type": "Monster",
@@ -26490,21 +25985,6 @@
         },
         {
             "type": "Monster",
-            "us": "Craicic Squid",
-            "lang": "奎爾珊烏賊"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Watcher",
-            "lang": "奎爾珊看守者"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Watcher",
-            "lang": "奎爾珊看守者"
-        },
-        {
-            "type": "Monster",
             "us": "Craicic Watcher",
             "lang": "奎爾珊看守者"
         },
@@ -26515,48 +25995,8 @@
         },
         {
             "type": "Monster",
-            "us": "Craicic Sand Spitter",
-            "lang": "奎爾珊噴砂爪蟹"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Sand Spitter",
-            "lang": "奎爾珊噴砂爪蟹"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Sand Spitter",
-            "lang": "奎爾珊噴砂爪蟹"
-        },
-        {
-            "type": "Monster",
             "us": "Craicic Shield Crab",
             "lang": "奎爾珊重盾巨蟹"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Shield Crab",
-            "lang": "奎爾珊重盾巨蟹"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Shield Crab",
-            "lang": "奎爾珊重盾巨蟹"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Shield Crab",
-            "lang": "奎爾珊重盾巨蟹"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Savage Crab",
-            "lang": "奎爾珊殘暴的蟹"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Savage Crab",
-            "lang": "奎爾珊殘暴的蟹"
         },
         {
             "type": "Monster",
@@ -26570,58 +26010,8 @@
         },
         {
             "type": "Monster",
-            "us": "Craicic Spider Crab",
-            "lang": "奎爾珊蛛蛛蟹"
-        },
-        {
-            "type": "Monster",
             "us": "Craicic Maw",
             "lang": "奎爾珊裂齒獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Maw",
-            "lang": "奎爾珊裂齒獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Maw",
-            "lang": "奎爾珊裂齒獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Maw",
-            "lang": "奎爾珊裂齒獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Maw",
-            "lang": "奎爾珊裂齒獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Maw",
-            "lang": "奎爾珊裂齒獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Maw",
-            "lang": "奎爾珊裂齒獸"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Chimeral",
-            "lang": "奎爾珊龍蜥"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Chimeral",
-            "lang": "奎爾珊龍蜥"
-        },
-        {
-            "type": "Monster",
-            "us": "Craicic Chimeral",
-            "lang": "奎爾珊龍蜥"
         },
         {
             "type": "Monster",
@@ -26635,36 +26025,6 @@
         },
         {
             "type": "Monster",
-            "us": "Farrul, First of the Plains",
-            "lang": "初始之地費爾羅"
-        },
-        {
-            "type": "Monster",
-            "us": "Farrul, First of the Plains",
-            "lang": "初始之地費爾羅"
-        },
-        {
-            "type": "Monster",
-            "us": "Farrul, First of the Plains",
-            "lang": "初始之地費爾羅"
-        },
-        {
-            "type": "Monster",
-            "us": "Saqawal, First of the Sky",
-            "lang": "初始之天斯卡沃"
-        },
-        {
-            "type": "Monster",
-            "us": "Saqawal, First of the Sky",
-            "lang": "初始之天斯卡沃"
-        },
-        {
-            "type": "Monster",
-            "us": "Saqawal, First of the Sky",
-            "lang": "初始之天斯卡沃"
-        },
-        {
-            "type": "Monster",
             "us": "Saqawal, First of the Sky",
             "lang": "初始之天斯卡沃"
         },
@@ -26672,36 +26032,6 @@
             "type": "Monster",
             "us": "Fenumus, First of the Night",
             "lang": "初始之夜菲恩絲"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumus, First of the Night",
-            "lang": "初始之夜菲恩絲"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumus, First of the Night",
-            "lang": "初始之夜菲恩絲"
-        },
-        {
-            "type": "Monster",
-            "us": "Fenumus, First of the Night",
-            "lang": "初始之夜菲恩絲"
-        },
-        {
-            "type": "Monster",
-            "us": "Craiceann, First of the Deep",
-            "lang": "初始之潭奎爾珊"
-        },
-        {
-            "type": "Monster",
-            "us": "Craiceann, First of the Deep",
-            "lang": "初始之潭奎爾珊"
-        },
-        {
-            "type": "Monster",
-            "us": "Craiceann, First of the Deep",
-            "lang": "初始之潭奎爾珊"
         },
         {
             "type": "Monster",
@@ -26759,64 +26089,674 @@
             "lang": "黑色莫里根"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "Unique",
+            "us": "Stormblood",
+            "lang": "浪潮之血"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "Unique",
+            "us": "Wellwater Phylactery",
+            "lang": "井泉魂罐"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "BaseType",
+            "us": "Conflagration",
+            "lang": "燎原箭矢"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "BaseType",
+            "us": "Dark Bargain",
+            "lang": "旋風斬"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "BaseType",
+            "us": "Divine Blast",
+            "lang": "解放"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "BaseType",
+            "us": "Holy Hammers",
+            "lang": "咒術枯萎"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "BaseType",
+            "us": "Holy Strike",
+            "lang": "神聖打擊"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "BaseType",
+            "us": "Kinetic Fusillade",
+            "lang": "力量穿引"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "BaseType",
+            "us": "Kinetic Rain",
+            "lang": "力量猛射"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "BaseType",
+            "us": "Mana-Infused Staff",
+            "lang": "魔能長杖"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "BaseType",
+            "us": "Pact of Beidat",
+            "lang": "貝達特誓約"
         },
         {
-            "type": "Monster",
-            "us": "Black Mórrigan",
-            "lang": "黑色莫里根"
+            "type": "BaseType",
+            "us": "Pact of Ghorr",
+            "lang": "戈沃誓約"
+        },
+        {
+            "type": "BaseType",
+            "us": "Pact of K'Tash",
+            "lang": "克塔什誓約"
+        },
+        {
+            "type": "BaseType",
+            "us": "Pact of Lycia",
+            "lang": "利希亞誓約"
+        },
+        {
+            "type": "BaseType",
+            "us": "Shield of Light",
+            "lang": "聖光盾擊"
+        },
+        {
+            "type": "BaseType",
+            "us": "Somatic Shell",
+            "lang": "心靈壁壘"
+        },
+        {
+            "type": "BaseType",
+            "us": "Holy Sweep",
+            "lang": "大地震擊"
+        },
+        {
+            "type": "BaseType",
+            "us": "Thunderstorm",
+            "lang": "天雷暴雨"
+        },
+        {
+            "type": "BaseType",
+            "us": "Wall of Force",
+            "lang": "力量之壁"
+        },
+        {
+            "type": "BaseType",
+            "us": "Annihilation Support",
+            "lang": "湮滅輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Blessed Call Support",
+            "lang": "禮贈呼喚輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Bloodsoaked Banner Support",
+            "lang": "浸血鬥旗輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Bonespire Support",
+            "lang": "骨刺輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Cast on Ward Break Support",
+            "lang": "保護破碎時施放輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Companionship Support",
+            "lang": "羈絆輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Congregation Support",
+            "lang": "聚眾輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Cooldown Recovery Support",
+            "lang": "冷卻恢復輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Crystalfall Support",
+            "lang": "晶墜輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Cull the Weak Support",
+            "lang": "弱者撲殺輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Divine Sentinel Support",
+            "lang": "神聖祝福輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Eclipse Support",
+            "lang": "地破輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Eldritch Blasphemy Support",
+            "lang": "效能輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Excommunicate Support",
+            "lang": "永恆祝福輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Exemplar Support",
+            "lang": "放逐輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Fissure Support",
+            "lang": "覺醒．火焰穿透輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Foulgrasp Support",
+            "lang": "護體輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Frostmage Support",
+            "lang": "冰寒之繫輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Gluttony Support",
+            "lang": "覺醒．和善輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Greater Ancestral Call Support",
+            "lang": "暴食輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Greater Chain Support",
+            "lang": "高階先祖怒嚎輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Greater Devour Support",
+            "lang": "高階連鎖輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Greater Fork Support",
+            "lang": "高階吞噬輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Greater Kinetic Instability Support",
+            "lang": "高階分裂輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Greater Multistrike Support",
+            "lang": "覺醒．高階多重投射輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Greater Spell Cascade Support",
+            "lang": "高階多重打擊輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Greater Spell Echo Support",
+            "lang": "高階秘能爆發輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Greater Unleash Support",
+            "lang": "高階施放迴響輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Hallow Support",
+            "lang": "守護者的祝福輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Hexpass Support",
+            "lang": "咒術綻放輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Hextoad Support",
+            "lang": "咒閃輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Hiveborn Support",
+            "lang": "高能地雷輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Invention Support",
+            "lang": "煉獄軍團輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Invert the Rules Support",
+            "lang": "發明輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Kinetic Instability Support",
+            "lang": "物品稀有度增幅輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Multiple Projectiles Support",
+            "lang": "擊退輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Lethal Dose Support",
+            "lang": "機率中毒輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Living Lightning Support",
+            "lang": "覺醒．閃電穿透輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Machinations Support",
+            "lang": "定位地雷輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Communion Support",
+            "lang": "召喚物生命輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Overheat Support",
+            "lang": "竭盡全力輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Overloaded Intensity Support",
+            "lang": "過熱輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Pacifism Support",
+            "lang": "超載強化輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Pyre Support",
+            "lang": "磨鍊輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Scornful Herald Support",
+            "lang": "虐待輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Transfusion Support",
+            "lang": "迅速烙印輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Unholy Trinity Support",
+            "lang": "覺醒．無邊異能輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Vaal Sacrifice Support",
+            "lang": "緊急詔令輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Vaal Temptation Support",
+            "lang": "瓦爾犧牲輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Void Shockwave Support",
+            "lang": "覺醒．虛空操縱輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Voidstorm Support",
+            "lang": "虛空震波輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Windburst Support",
+            "lang": "覺醒．元素攻擊傷害輔助"
+        },
+        {
+            "type": "BaseType",
+            "us": "Ghostflame Blade",
+            "lang": "青焰利刃"
+        },
+        {
+            "type": "BaseType",
+            "us": "Somatic Wand",
+            "lang": "夢境之錘"
+        },
+        {
+            "type": "BaseType",
+            "us": "Blasting Wand",
+            "lang": "爆裂魔杖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Kinetic Wand",
+            "lang": "長杖"
+        },
+        {
+            "type": "Unique",
+            "us": "The Broken Elegy",
+            "lang": "破碎輓歌"
+        },
+        {
+            "type": "Unique",
+            "us": "Dread Captain's Cutlass",
+            "lang": "滅亡海盜彎刀"
+        },
+        {
+            "type": "Unique",
+            "us": "Festering Resentment",
+            "lang": "潰爛怨恨"
+        },
+        {
+            "type": "Unique",
+            "us": "Fleshrender",
+            "lang": "血肉撕扯者"
+        },
+        {
+            "type": "Unique",
+            "us": "Jiquani's Potential",
+            "lang": "吉卡尼的潛力"
+        },
+        {
+            "type": "Unique",
+            "us": "Replica Maata's Teaching",
+            "lang": "贗品．終息"
+        },
+        {
+            "type": "Unique",
+            "us": "Skysunder",
+            "lang": "破碎傳承者"
+        },
+        {
+            "type": "Unique",
+            "us": "Spinesnatch",
+            "lang": "先驅之脊"
+        },
+        {
+            "type": "Unique",
+            "us": "The Bane of Hope",
+            "lang": "毀滅白光"
+        },
+        {
+            "type": "Unique",
+            "us": "The Crustacean's Call",
+            "lang": "緋紅風暴"
+        },
+        {
+            "type": "Unique",
+            "us": "The Desecrated Chalice",
+            "lang": "黯黑賢者"
+        },
+        {
+            "type": "Unique",
+            "us": "The Flame of Hope",
+            "lang": "惡言聖語"
+        },
+        {
+            "type": "Unique",
+            "us": "The Golden Charlatan",
+            "lang": "女神的束縛"
+        },
+        {
+            "type": "Unique",
+            "us": "The Grey Wind",
+            "lang": "斑駁蒼杖"
+        },
+        {
+            "type": "Unique",
+            "us": "The Monastery Bell",
+            "lang": "生者之刃"
+        },
+        {
+            "type": "Unique",
+            "us": "The Sacred Chalice",
+            "lang": "漣漪冥想"
+        },
+        {
+            "type": "Unique",
+            "us": "The Sands of Time",
+            "lang": "神浸聖盃"
+        },
+        {
+            "type": "Unique",
+            "us": "Unlight Extant",
+            "lang": "黯光存現"
+        },
+        {
+            "type": "Unique",
+            "us": "Wing of the Wyvern",
+            "lang": "飛龍之翼"
+        },
+        {
+            "type": "BaseType",
+            "us": "Perfect Adherent of Zarokh",
+            "lang": "完美澤洛克的黨羽"
+        },
+        {
+            "type": "BaseType",
+            "us": "Imperfect Adherent of Zarokh",
+            "lang": "不完美澤洛克的黨羽"
+        },
+        {
+            "type": "BaseType",
+            "us": "Adherent of Zarokh",
+            "lang": "澤洛克的黨羽"
+        },
+        {
+            "type": "BaseType",
+            "us": "Perfect Astral Lich",
+            "lang": "完美星界巫妖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Imperfect Astral Lich",
+            "lang": "不完美星界巫妖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Astral Lich",
+            "lang": "星界巫妖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Perfect Conjuror of Rot",
+            "lang": "完美腐化魔者"
+        },
+        {
+            "type": "BaseType",
+            "us": "Imperfect Conjuror of Rot",
+            "lang": "不完美腐化魔者"
+        },
+        {
+            "type": "BaseType",
+            "us": "Conjuror of Rot",
+            "lang": "腐化魔者"
+        },
+        {
+            "type": "Unique",
+            "us": "Refiner's Bargain",
+            "lang": "精煉廠的講價者"
+        },
+        {
+            "type": "BaseType",
+            "us": "Storming Eshgraft",
+            "lang": "艾許的雷暴接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Replicating Eshgraft",
+            "lang": "艾許的重現接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Draining Eshgraft",
+            "lang": "艾許的汲取接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Jolting Eshgraft",
+            "lang": "艾許的震顫接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Squalling Tulgraft",
+            "lang": "托沃的狂號接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Freezing Tulgraft",
+            "lang": "托沃的冷凍接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Summoning Tulgraft",
+            "lang": "托沃的召喚接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Aegis Tulgraft",
+            "lang": "托沃的聖盾接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Fleshgraft",
+            "lang": "血肉接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Battering Uulgraft",
+            "lang": "烏爾尼托的破壞接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Spiking Uulgraft",
+            "lang": "烏爾尼托的銳釘接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Impaling Uulgraft",
+            "lang": "烏爾尼托的穿刺接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Hardening Uulgraft",
+            "lang": "烏爾尼托的硬化接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Molten Xophgraft",
+            "lang": "索伏的熔岩接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Erupting Xophgraft",
+            "lang": "索伏的噴湧接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Flamecaller Xophgraft",
+            "lang": "索伏的換焰接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Stoking Xophgraft",
+            "lang": "索伏的燃灼接肢"
+        },
+        {
+            "type": "BaseType",
+            "us": "Lavish Wombgift",
+            "lang": "奢華之胎贈"
+        },
+        {
+            "type": "BaseType",
+            "us": "Provisioning Wombgift",
+            "lang": "供應之胎贈"
+        },
+        {
+            "type": "BaseType",
+            "us": "Growing Wombgift",
+            "lang": "成長之胎贈"
+        },
+        {
+            "type": "BaseType",
+            "us": "Mysterious Wombgift",
+            "lang": "神秘之胎贈"
+        },
+        {
+            "type": "BaseType",
+            "us": "Ancient Wombgift",
+            "lang": "古老之胎贈"
+        },
+        {
+            "type": "BaseType",
+            "us": "Enshrouded Body Armour",
+            "lang": "壟罩的胸甲"
+        },
+        {
+            "type": "BaseType",
+            "us": "Enshrouded Boots",
+            "lang": "壟罩的鞋子"
+        },
+        {
+            "type": "BaseType",
+            "us": "Enshrouded Gloves",
+            "lang": "壟罩的手套"
+        },
+        {
+            "type": "BaseType",
+            "us": "Enshrouded Helmet",
+            "lang": "壟罩的頭盔"
+        },
+        {
+            "type": "BaseType",
+            "us": "Enshrouded Shield",
+            "lang": "壟罩的盾牌"
+        },
+        {
+            "type": "BaseType",
+            "us": "Coral Forest Chart",
+            "lang": "珊瑚林海圖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Coral Reef Chart",
+            "lang": "珊瑚礁海圖"
+        },
+        {
+            "type": "BaseType",
+            "us": "Sandy Seabed Chart",
+            "lang": "沙質海床海圖"
         }
     ]
 }
