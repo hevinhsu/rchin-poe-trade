@@ -1741,7 +1741,7 @@ export default {
       let tempStat = []
       let itemDisplayStats = [] // 該物品顯示的詞綴陣列
       let itemStatStart = 0 // 物品隨機詞綴初始位置
-      let itemStatEnd = itemArray.length - 1 // 物品隨機詞綴結束位置
+      let itemStatEnd = itemArray.length // 物品隨機詞綴結束位置
 
       function spliceWrapStats(spliceNumber, index) { //配合 splice function 與 \n 數量調整詞綴結束位置
         itemArray.splice(index + 1, spliceNumber)
@@ -1805,7 +1805,7 @@ export default {
         } else if (element.indexOf("卓烙總督物品") > -1 || element.indexOf("吞噬天地物品") > -1 || element.indexOf("Searing Exarch Item") > -1 || element.indexOf("Eater of Worlds Item") > -1) {
           spliceWrapStats(2, index + 1) // 忽略 3.17 新勢力詞綴
         }
-        if (element === "--------" && !isEndPoint && itemStatStart && index > itemStatStart && itemStatEnd == itemArray.length - 1) { // 判斷隨機詞墜結束點
+        if (element === "--------" && !isEndPoint && itemStatStart && index > itemStatStart && itemStatEnd === itemArray.length) { // 判斷隨機詞墜結束點
           itemStatEnd = index
         }
         if (element.indexOf('未鑑定') > -1) {
