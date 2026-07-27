@@ -450,6 +450,31 @@ function getAdvancedStatType (text) {
   return match ? match[1] : ''
 }
 
+function normalizeAdvancedStats (itemArray) {
+  let advancedStatType = ''
+
+  return itemArray.reduce((normalizedItemArray, line) => {
+    const detectedAdvancedStatType = getAdvancedStatType(line)
+    if (detectedAdvancedStatType) {
+      advancedStatType = detectedAdvancedStatType
+      return normalizedItemArray
+    }
+
+    if (advancedStatType && line && line !== '--------') {
+      normalizedItemArray.push(
+        advancedStatType === '固定詞綴' && !line.includes('(implicit)')
+          ? `${line} (implicit)`
+          : line
+      )
+      advancedStatType = ''
+      return normalizedItemArray
+    }
+
+    normalizedItemArray.push(line)
+    return normalizedItemArray
+  }, [])
+}
+
 function extractStatValues (itemText, statTemplate) {
   const numberPattern = '([+-]?\\d+(?:\\.\\d+)?)'
   const normalizedItemText = removeRollRanges(itemText)
@@ -1686,6 +1711,7 @@ export default {
       this.searchTrade(this.searchJson)
     }, 500),
     itemStatsAnalysis(itemArray, rarityFlag) {
+      itemArray = normalizeAdvancedStats(itemArray)
       let priceText = itemArray[itemArray.length - 2]
       if (priceText.indexOf(': ~b/o') > -1 || priceText.indexOf(': ~price') > -1 || priceText.indexOf('Note:') > -1) {
         // 處理在高倉標價後搜尋的物品陣列
@@ -1724,12 +1750,6 @@ export default {
 
       itemArray.forEach((element, index) => {
         let isEndPoint = index > 0 ? itemArray[index - 1].indexOf("(enchant)") > -1 || itemArray[index - 1].indexOf("(implicit)") > -1 || itemArray[index - 1].indexOf("(scourge)") > -1 : false
-        if (element === "--------") {
-          const sectionStart = itemArray.lastIndexOf("--------", index - 1) + 1
-          isEndPoint = isEndPoint || itemArray
-            .slice(sectionStart, index)
-            .some(statLine => getAdvancedStatType(statLine) === '固定詞綴')
-        }
         // "--------" 字串前一筆資料若為固定詞或附魔詞或災魘詞，則不將此 index 視為詞綴結束點
         if (stringSimilarity.compareTwoStrings(element, '魔符階級:') > 0.7) {
           itemStatStart = index + 2
@@ -1794,20 +1814,12 @@ export default {
         }
       });
 
-      let advancedStatType = ''
       for (let index = itemStatStart; index < itemStatEnd; index++) {
-        const detectedAdvancedStatType = getAdvancedStatType(itemArray[index])
-        if (detectedAdvancedStatType) {
-          advancedStatType = detectedAdvancedStatType
-          continue
-        }
         if (itemArray[index] !== "--------" && itemArray[index]) {
           let text = removeRollRanges(itemArray[index])
           itemDisplayStats.push(itemArray[index])
-          if (itemArray[index].indexOf('(implicit)') > -1 || advancedStatType === '固定詞綴') { // 固定屬性
-            if (text.indexOf('(implicit)') > -1) {
-              text = text.substring(0, text.indexOf('(implicit)')) // 刪除(implicit)字串
-            }
+          if (itemArray[index].indexOf('(implicit)') > -1) { // 固定屬性
+            text = text.substring(0, text.indexOf('(implicit)')) // 刪除(implicit)字串
             tempStat.push(this.findBestStat(text, this.implicitStats))
             tempStat[tempStat.length - 1].type = "固定"
           } else if (itemArray[index].indexOf('(fractured)') > -1) { // 破裂
@@ -1837,7 +1849,6 @@ export default {
             tempStat.push(this.findBestStat(text, this.explicitStats))
             tempStat[tempStat.length - 1].type = "隨機"
           }
-          advancedStatType = ''
         }
       }
       // console.log(itemDisplayStats)
