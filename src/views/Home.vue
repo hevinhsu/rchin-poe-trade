@@ -2974,8 +2974,7 @@ export default {
       }
       this.resetSearchData();
       this.searchJson = JSON.parse(JSON.stringify(this.searchJson_Def)); // Deep Copy：用JSON.stringify把物件轉成字串 再用JSON.parse把字串轉成新的物件
-      const NL = this.newLine
-      let itemArray = item.split(NL); // 以行數拆解複製物品文字
+      let itemArray = item.split(/\r?\n/); // 同時支援 Windows CRLF 與 LF 換行
       itemArray.splice(0, 1); // 暫時移除 3.14 增加 物品種類 的資訊以符合原先邏輯
       if (itemArray[1].indexOf('你無法使用這項裝備，它的數值將被忽略') > -1) {
         itemArray.splice(1, 2);
