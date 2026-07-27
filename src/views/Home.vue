@@ -437,6 +437,25 @@ const {
   clipboard,
   shell
 } = require('electron')
+
+function extractStatValues (itemText, statTemplate) {
+  const numberPattern = '([+-]?\\d+(?:\\.\\d+)?)'
+  const normalizedItemText = itemText
+    .replace(/\((?:implicit|fractured|scourge|crafted|enchant)\)/g, '')
+    .replace('減少', '增加')
+    .trim()
+  const templatePattern = statTemplate
+    .replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    .replace(/(?:\\\+|-)#/g, numberPattern)
+    .replace(/#/g, numberPattern)
+    .replace(/\s+/g, '\\s*')
+  const match = normalizedItemText.match(new RegExp(templatePattern))
+
+  return match
+    ? match.slice(1).map(Number).filter(Number.isFinite)
+    : []
+}
+
 export default {
   name: 'home',
   components: {
@@ -1919,12 +1938,9 @@ export default {
           default:
             break;
         }
-        let itemStatArray = itemStatText.split(' ') // 將物品上的詞綴拆解
-        let matchStatArray = apiStatText.split(' ') // 將詞綴資料庫上的詞綴拆解
-        // console.log(itemStatText)
-        // console.log(matchStatArray)
-        let randomMinValue = '' // 預設詞綴隨機數值最小值為空值
-        let randomMaxValue = '' // 預設詞綴隨機數值最大值為空值
+        const statValues = extractStatValues(itemStatText, apiStatText)
+        let randomMinValue = statValues.length > 0 ? statValues[0] : '' // 預設詞綴隨機數值最小值為空值
+        let randomMaxValue = statValues.length > 1 ? statValues[1] : '' // 預設詞綴隨機數值最大值為空值
         let optionValue = 0 // 星團珠寶附魔 / 項鍊塗油配置 / 禁忌烈焰.血肉配置 的 ID
 
         if (statID === "enchant.stat_3948993189") {
@@ -1974,26 +1990,6 @@ export default {
               break;
           }
           apiStatText = `只會影響『${areaStat}』範圍內的天賦`
-        } else {
-          for (let index = 0; index < itemStatArray.length; index++) { // 比較由空格拆掉後的詞綴陣列元素
-            if (randomMinValue && itemStatArray[index] !== matchStatArray[index]) { // 物品詞綴最大值
-              randomMaxValue = parseFloat(itemStatArray[index].replace(/[+-]^\D+/g, ''))
-              randomMaxValue = isNaN(randomMaxValue) ? '' : randomMaxValue
-            }
-            if (!randomMinValue && itemStatArray[index] !== matchStatArray[index]) { // 物品詞綴最小值
-              randomMinValue = parseFloat(itemStatArray[index].replace(/[+-]^\D+/g, ''))
-              randomMinValue = isNaN(randomMinValue) ? '' : randomMinValue
-              if (matchStatArray[index]) {
-                if (matchStatArray[index].indexOf('，#') > -1) { // 處理隨機數值在'，'後的詞綴(無法用空格符號 split)
-                  let tempStat = itemStatArray[index].substring(itemStatArray[index].indexOf('，') + 1)
-                  randomMinValue = parseFloat(tempStat.replace(/[+-]^\D+/g, ''))
-                } else if (matchStatArray[index].indexOf('：#') > -1) { // 處理隨機數值在'：'後的詞綴(無法用空格符號 split)
-                  let tempStat = itemStatArray[index].substring(itemStatArray[index].indexOf('：') + 1)
-                  randomMinValue = parseFloat(tempStat.replace(/[+-]^\D+/g, ''))
-                }
-              }
-            }
-          }
         }
         let isNegativeStat = false // API 詞綴只有"增加"，但物品可能有"減少"詞綴相關處理
         if (apiStatText.includes('增加') && itemStatText.includes('減少')) {
@@ -2115,7 +2111,7 @@ export default {
           "option": optionValue,
           "min": randomMinValue,
           "max": randomMaxValue,
-          "isValue": randomMinValue ? true : false,
+          "isValue": statValues.length > 0 || randomMinValue !== '' || randomMaxValue !== '',
           "isNegative": isNegativeStat,
           "isSearch": isStatSearch,
           "type": element.type
